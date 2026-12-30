@@ -101,8 +101,6 @@ The `single` and `joint` searches use the settings in [`model/paper_config.json`
 
 The simulator propagates changes through the fitted network and scores the resulting profiles. The selected targets and mean predicted change are recorded in `run.json`; detailed response results are written to `response.csv` when available.
 
-These outputs are model simulations. They should not be interpreted as measured biological responses or as evidence that a proposed intervention will produce the predicted effect in an experiment or in a person.
-
 ## Verify the release
 
 Run:
