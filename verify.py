@@ -71,8 +71,10 @@ def main():
             print("External AUC", auc)
             assert round(auc, 3) == 0.841
         if label == "fermentation":
+            assert meta.at["T0", "substrate"] == "Pre-fermentation baseline"
+            assert meta.at["T0", "delta_H"] == 0
             np.testing.assert_allclose(
-                result.H - result.H["NC"], meta.delta_H, atol=2e-5
+                result.H - result.H["T0"], meta.delta_H, atol=2e-5
             )
             assert round(meta.delta_H["GLC"], 3) == 0.149
     assert (
