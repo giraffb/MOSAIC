@@ -19,11 +19,11 @@ python -m pip install -r requirements.txt
 
 ## Score a set of samples
 
-The example below scores the fermentation profiles and reports each sample's difference from the negative control:
+The example below scores the pre-fermentation baseline (T0) and 13 profiles collected after 24 h. For each substrate and the glucose positive control, ΔH is H at 24 h minus H at T0.
 
 ```bash
 python mosaic.py score data/fermentation/abundance.csv.gz \
-  --reference NC \
+  --reference T0 \
   --out results/fermentation
 ```
 
@@ -39,7 +39,7 @@ The example produces the following scores:
 
 | Sample | H | ΔH |
 | --- | ---: | ---: |
-| Negative control | −0.027918 | 0 |
+| Pre-fermentation baseline (T0) | −0.027918 | 0 |
 | Glucose | 0.120650 | 0.148568 |
 | Inulin | 0.539357 | 0.567275 |
 | Fructooligosaccharides | 0.528690 | 0.556609 |
@@ -64,8 +64,8 @@ Use `explain` to inspect the terms contributing to a sample's score:
 
 ```bash
 python mosaic.py explain data/fermentation/abundance.csv.gz \
-  --sample NC \
-  --out results/nc_terms
+  --sample T0 \
+  --out results/t0_terms
 ```
 
 The resulting `terms.csv` contains three components for each core species:
@@ -84,13 +84,13 @@ The repository includes three ways to explore changes to a sample:
 
 ```bash
 python mosaic.py ihg data/fermentation/abundance.csv.gz \
-  --sample NC --out results/nc_ihg
+  --sample T0 --out results/t0_ihg
 
 python mosaic.py single data/fermentation/abundance.csv.gz \
-  --sample NC --out results/nc_single
+  --sample T0 --out results/t0_single
 
 python mosaic.py joint data/fermentation/abundance.csv.gz \
-  --sample NC --out results/nc_joint
+  --sample T0 --out results/t0_joint
 ```
 
 - `ihg` evaluates each eligible species along an abundance path, from its baseline value to either zero or twice that value. It integrates the predicted change in `H` along the path using the trapezoidal rule. Results include `ranking.csv`, `curves.csv` and `eligibility.csv`.
