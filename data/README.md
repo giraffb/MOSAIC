@@ -9,7 +9,7 @@ Each sample-level directory contains an `abundance.csv.gz` table and a `metadata
 | [palleja](palleja) | 57 | Antibiotic exposure and recovery |
 | [goll](goll) | 83 | Fecal microbiota transplantation, including 17 donor samples |
 | [tanes](tanes) | 427 | Diet, antibiotics and bowel cleansing |
-| [fermentation](fermentation) | 14 | 12 substrates, glucose and a negative control |
+| [fermentation](fermentation) | 14 | Pre-fermentation baseline, 12 substrates and glucose at 24 h |
 
 ## Cross-sectional studies
 
@@ -27,4 +27,4 @@ Participant codes are local to each cohort. Use `visit_code` and the available t
 
 ## Fermentation
 
-The profiles represent the 24-hour endpoint. NC denotes the negative control and GLC denotes glucose. Substrate names and observed differences from NC are in [metadata.csv](fermentation/metadata.csv). Each row represents one condition in the pooled-inoculum experiment.
+T0 is the pooled inoculum sampled before fermentation (0 h). The remaining 13 profiles were collected after 24 h of fermentation with 12 substrates or glucose (GLC, positive control). In [metadata.csv](fermentation/metadata.csv), `delta_H` is the difference between each profile’s H and H at T0. The T0 row therefore has a value of 0. This comparison measures change from baseline and includes changes associated with incubation.
