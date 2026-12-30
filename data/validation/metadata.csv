@@ -1,0 +1,1455 @@
+sample_id,cohort_id,cohort,is_healthy,disease,primary_record,H,mode
+validation_00000,C073,ZhuF_2020,1,healthy,True,-0.68558013,1
+validation_00001,C073,ZhuF_2020,1,healthy,True,0.6920333,2
+validation_00002,C073,ZhuF_2020,0,Schizophrenia,True,-0.28578496,1
+validation_00003,C073,ZhuF_2020,1,healthy,True,-0.28409803,1
+validation_00004,C073,ZhuF_2020,1,healthy,True,0.3678294,2
+validation_00005,C073,ZhuF_2020,0,Schizophrenia,True,-0.34818006,1
+validation_00006,C073,ZhuF_2020,1,healthy,True,-0.613902,1
+validation_00007,C073,ZhuF_2020,0,Schizophrenia,True,-0.12096524,2
+validation_00008,C073,ZhuF_2020,1,healthy,True,-0.58243644,1
+validation_00009,C073,ZhuF_2020,0,Schizophrenia,True,-0.0074037015,2
+validation_00010,C073,ZhuF_2020,0,Schizophrenia,True,-0.43399358,1
+validation_00011,C073,ZhuF_2020,1,healthy,True,0.8223106,2
+validation_00012,C073,ZhuF_2020,0,Schizophrenia,True,-0.5028923,1
+validation_00013,C073,ZhuF_2020,0,Schizophrenia,True,-1.0005158,2
+validation_00014,C073,ZhuF_2020,0,Schizophrenia,True,0.11381817,2
+validation_00015,C073,ZhuF_2020,1,healthy,True,0.056409955,2
+validation_00016,C073,ZhuF_2020,1,healthy,True,0.9879044,2
+validation_00017,C073,ZhuF_2020,1,healthy,True,0.62832046,2
+validation_00018,C073,ZhuF_2020,0,Schizophrenia,True,0.9931563,2
+validation_00019,C073,ZhuF_2020,0,Schizophrenia,True,-0.33568358,1
+validation_00020,C073,ZhuF_2020,1,healthy,True,-1.0813686,1
+validation_00021,C073,ZhuF_2020,0,Schizophrenia,True,-0.8160182,1
+validation_00022,C073,ZhuF_2020,0,Schizophrenia,True,0.82582843,2
+validation_00023,C073,ZhuF_2020,0,Schizophrenia,True,-0.14852291,1
+validation_00024,C073,ZhuF_2020,0,Schizophrenia,True,-0.31114483,1
+validation_00025,C073,ZhuF_2020,1,healthy,True,-0.14748001,1
+validation_00026,C073,ZhuF_2020,0,Schizophrenia,True,-0.5692214,1
+validation_00027,C073,ZhuF_2020,1,healthy,True,0.17973475,1
+validation_00028,C073,ZhuF_2020,0,Schizophrenia,True,-0.4567883,1
+validation_00029,C073,ZhuF_2020,1,healthy,True,-0.0370332,2
+validation_00030,C073,ZhuF_2020,0,Schizophrenia,True,1.7721475,2
+validation_00031,C073,ZhuF_2020,0,Schizophrenia,True,-1.6469411,1
+validation_00032,C073,ZhuF_2020,0,Schizophrenia,True,0.11917251,2
+validation_00033,C073,ZhuF_2020,0,Schizophrenia,True,0.2715164,2
+validation_00034,C073,ZhuF_2020,1,healthy,True,-0.5179802,1
+validation_00035,C073,ZhuF_2020,0,Schizophrenia,True,0.6378436,2
+validation_00036,C073,ZhuF_2020,0,Schizophrenia,True,-0.19079077,2
+validation_00037,C073,ZhuF_2020,1,healthy,True,0.06687611,2
+validation_00038,C073,ZhuF_2020,1,healthy,True,0.50184757,2
+validation_00039,C073,ZhuF_2020,1,healthy,True,0.69559026,2
+validation_00040,C073,ZhuF_2020,0,Schizophrenia,True,0.1500691,1
+validation_00041,C073,ZhuF_2020,1,healthy,True,0.83644426,2
+validation_00042,C073,ZhuF_2020,0,Schizophrenia,True,-0.3443036,2
+validation_00043,C073,ZhuF_2020,0,Schizophrenia,True,-0.40365404,1
+validation_00044,C073,ZhuF_2020,1,healthy,True,-0.52397877,1
+validation_00045,C073,ZhuF_2020,0,Schizophrenia,True,-0.31727296,1
+validation_00046,C073,ZhuF_2020,0,Schizophrenia,True,0.39233503,2
+validation_00047,C073,ZhuF_2020,0,Schizophrenia,True,-0.32057166,2
+validation_00048,C073,ZhuF_2020,0,Schizophrenia,True,-0.70073307,1
+validation_00049,C073,ZhuF_2020,1,healthy,True,-0.2219944,2
+validation_00050,C073,ZhuF_2020,1,healthy,True,0.83847904,2
+validation_00051,C073,ZhuF_2020,1,healthy,True,0.97983056,2
+validation_00052,C073,ZhuF_2020,0,Schizophrenia,True,-0.45935655,1
+validation_00053,C073,ZhuF_2020,0,Schizophrenia,True,-0.1686045,2
+validation_00054,C073,ZhuF_2020,0,Schizophrenia,True,-0.25942022,1
+validation_00055,C073,ZhuF_2020,1,healthy,True,-0.3715937,1
+validation_00056,C073,ZhuF_2020,0,Schizophrenia,True,-0.18484211,2
+validation_00057,C073,ZhuF_2020,0,Schizophrenia,True,-0.041065335,1
+validation_00058,C073,ZhuF_2020,0,Schizophrenia,True,-0.51360047,2
+validation_00059,C073,ZhuF_2020,0,Schizophrenia,True,-1.7419542,1
+validation_00060,C073,ZhuF_2020,0,Schizophrenia,True,-0.48987973,1
+validation_00061,C073,ZhuF_2020,1,healthy,True,-0.57805383,1
+validation_00062,C073,ZhuF_2020,1,healthy,True,0.41729125,2
+validation_00063,C073,ZhuF_2020,0,Schizophrenia,True,-0.035947323,2
+validation_00064,C073,ZhuF_2020,0,Schizophrenia,True,-0.21972775,1
+validation_00065,C073,ZhuF_2020,0,Schizophrenia,True,0.5813469,2
+validation_00066,C073,ZhuF_2020,1,healthy,True,-0.5564889,1
+validation_00067,C073,ZhuF_2020,1,healthy,True,-0.6059426,1
+validation_00068,C073,ZhuF_2020,1,healthy,True,0.80682105,2
+validation_00069,C073,ZhuF_2020,0,Schizophrenia,True,0.114488006,1
+validation_00070,C073,ZhuF_2020,0,Schizophrenia,True,0.41697598,2
+validation_00071,C073,ZhuF_2020,0,Schizophrenia,True,0.547763,2
+validation_00072,C073,ZhuF_2020,1,healthy,True,0.28634858,2
+validation_00073,C073,ZhuF_2020,1,healthy,True,-0.18153262,2
+validation_00074,C073,ZhuF_2020,0,Schizophrenia,True,0.5819392,2
+validation_00075,C073,ZhuF_2020,1,healthy,True,0.9758574,2
+validation_00076,C073,ZhuF_2020,1,healthy,True,0.16487166,2
+validation_00077,C073,ZhuF_2020,1,healthy,True,-0.35579073,1
+validation_00078,C073,ZhuF_2020,0,Schizophrenia,True,-1.0495661,1
+validation_00079,C073,ZhuF_2020,1,healthy,True,0.49673462,2
+validation_00080,C073,ZhuF_2020,1,healthy,True,-0.6158755,1
+validation_00081,C073,ZhuF_2020,1,healthy,True,0.7678245,2
+validation_00082,C073,ZhuF_2020,1,healthy,True,1.4319803,2
+validation_00083,C073,ZhuF_2020,0,Schizophrenia,True,0.9498672,2
+validation_00084,C073,ZhuF_2020,1,healthy,True,0.6198803,2
+validation_00085,C073,ZhuF_2020,1,healthy,True,0.6351676,2
+validation_00086,C073,ZhuF_2020,0,Schizophrenia,True,-0.23267865,2
+validation_00087,C073,ZhuF_2020,0,Schizophrenia,True,-0.21728891,2
+validation_00088,C073,ZhuF_2020,1,healthy,True,-0.731691,1
+validation_00089,C073,ZhuF_2020,0,Schizophrenia,True,-0.1907754,2
+validation_00090,C073,ZhuF_2020,1,healthy,True,0.7478607,2
+validation_00091,C073,ZhuF_2020,0,Schizophrenia,True,-0.5506795,1
+validation_00092,C073,ZhuF_2020,0,Schizophrenia,True,0.11010566,1
+validation_00093,C073,ZhuF_2020,0,Schizophrenia,True,1.1538122,2
+validation_00094,C073,ZhuF_2020,1,healthy,True,1.4294536,2
+validation_00095,C073,ZhuF_2020,1,healthy,True,0.16393423,2
+validation_00096,C073,ZhuF_2020,1,healthy,True,-0.13855803,1
+validation_00097,C073,ZhuF_2020,1,healthy,True,0.17701334,2
+validation_00098,C073,ZhuF_2020,0,Schizophrenia,True,-0.40533745,2
+validation_00099,C073,ZhuF_2020,1,healthy,True,-1.1809794,1
+validation_00100,C073,ZhuF_2020,0,Schizophrenia,True,0.622784,2
+validation_00101,C073,ZhuF_2020,0,Schizophrenia,True,-0.19339871,2
+validation_00102,C073,ZhuF_2020,1,healthy,True,0.879011,2
+validation_00103,C073,ZhuF_2020,1,healthy,True,0.3267624,2
+validation_00104,C073,ZhuF_2020,1,healthy,True,0.15475804,2
+validation_00105,C073,ZhuF_2020,1,healthy,True,0.36301082,1
+validation_00106,C073,ZhuF_2020,0,Schizophrenia,True,-0.17870915,1
+validation_00107,C073,ZhuF_2020,1,healthy,True,0.00032618642,2
+validation_00108,C073,ZhuF_2020,0,Schizophrenia,True,-0.33952445,2
+validation_00109,C073,ZhuF_2020,1,healthy,True,-0.25202072,2
+validation_00110,C073,ZhuF_2020,1,healthy,True,-0.13568568,2
+validation_00111,C073,ZhuF_2020,1,healthy,True,0.98132646,2
+validation_00112,C073,ZhuF_2020,0,Schizophrenia,True,-0.4990666,1
+validation_00113,C073,ZhuF_2020,1,healthy,True,-0.66058254,1
+validation_00114,C073,ZhuF_2020,1,healthy,True,-0.4770177,1
+validation_00115,C073,ZhuF_2020,0,Schizophrenia,True,-0.36509228,1
+validation_00116,C073,ZhuF_2020,0,Schizophrenia,True,-1.0500814,1
+validation_00117,C073,ZhuF_2020,0,Schizophrenia,True,-0.30126053,2
+validation_00118,C073,ZhuF_2020,1,healthy,True,-0.06986529,2
+validation_00119,C073,ZhuF_2020,1,healthy,True,-0.2826829,1
+validation_00120,C073,ZhuF_2020,1,healthy,True,0.5460106,2
+validation_00121,C073,ZhuF_2020,0,Schizophrenia,True,-0.97621655,1
+validation_00122,C073,ZhuF_2020,0,Schizophrenia,True,-0.0071721077,1
+validation_00123,C073,ZhuF_2020,0,Schizophrenia,True,0.6296411,2
+validation_00124,C073,ZhuF_2020,0,Schizophrenia,True,0.40392897,2
+validation_00125,C073,ZhuF_2020,0,Schizophrenia,True,0.34326735,2
+validation_00126,C073,ZhuF_2020,1,healthy,True,0.7008091,2
+validation_00127,C073,ZhuF_2020,0,Schizophrenia,True,-1.4749951,1
+validation_00128,C073,ZhuF_2020,0,Schizophrenia,True,0.7032996,1
+validation_00129,C073,ZhuF_2020,1,healthy,True,0.5571152,2
+validation_00130,C073,ZhuF_2020,0,Schizophrenia,True,0.05887243,2
+validation_00131,C073,ZhuF_2020,1,healthy,True,0.7600499,2
+validation_00132,C073,ZhuF_2020,0,Schizophrenia,True,-0.17525488,2
+validation_00133,C073,ZhuF_2020,0,Schizophrenia,True,0.17300433,2
+validation_00134,C073,ZhuF_2020,1,healthy,True,0.09646055,2
+validation_00135,C073,ZhuF_2020,0,Schizophrenia,True,1.289572,2
+validation_00136,C073,ZhuF_2020,0,Schizophrenia,True,-0.35383427,1
+validation_00137,C073,ZhuF_2020,1,healthy,True,0.3110513,2
+validation_00138,C073,ZhuF_2020,1,healthy,True,-0.37746465,2
+validation_00139,C073,ZhuF_2020,1,healthy,True,-0.2597453,2
+validation_00140,C073,ZhuF_2020,1,healthy,True,0.121139824,2
+validation_00141,C073,ZhuF_2020,1,healthy,True,0.6028597,2
+validation_00142,C073,ZhuF_2020,0,Schizophrenia,True,0.6355706,2
+validation_00143,C073,ZhuF_2020,0,Schizophrenia,True,0.96692485,2
+validation_00144,C073,ZhuF_2020,1,healthy,True,-0.37076557,1
+validation_00145,C073,ZhuF_2020,1,healthy,True,-0.46440947,1
+validation_00146,C073,ZhuF_2020,1,healthy,True,0.75588727,2
+validation_00147,C073,ZhuF_2020,1,healthy,True,0.26720935,2
+validation_00148,C073,ZhuF_2020,1,healthy,True,-0.9660443,1
+validation_00149,C073,ZhuF_2020,1,healthy,True,-0.04472798,1
+validation_00150,C073,ZhuF_2020,1,healthy,True,0.07739708,2
+validation_00151,C073,ZhuF_2020,1,healthy,True,0.078855276,1
+validation_00152,C073,ZhuF_2020,0,Schizophrenia,True,-0.37304348,2
+validation_00153,C073,ZhuF_2020,1,healthy,True,0.2173152,2
+validation_00154,C073,ZhuF_2020,0,Schizophrenia,True,0.71609443,2
+validation_00155,C073,ZhuF_2020,0,Schizophrenia,True,0.595228,2
+validation_00156,C073,ZhuF_2020,1,healthy,True,0.1125471,2
+validation_00157,C073,ZhuF_2020,0,Schizophrenia,True,0.9778091,2
+validation_00158,C073,ZhuF_2020,1,healthy,True,-1.3131337,1
+validation_00159,C073,ZhuF_2020,0,Schizophrenia,True,-0.39108896,2
+validation_00160,C073,ZhuF_2020,1,healthy,True,-0.8130324,1
+validation_00161,C073,ZhuF_2020,0,Schizophrenia,True,-0.7077645,1
+validation_00162,C039,NagySzakalD_2017,0,ME/CFS,True,-0.4407972,1
+validation_00163,C039,NagySzakalD_2017,0,ME/CFS,True,-0.40064234,2
+validation_00164,C039,NagySzakalD_2017,0,ME/CFS,True,-1.170467,1
+validation_00165,C039,NagySzakalD_2017,0,ME/CFS,True,-1.4320694,1
+validation_00166,C039,NagySzakalD_2017,1,healthy,True,1.1497324,2
+validation_00167,C039,NagySzakalD_2017,1,healthy,True,0.35822418,2
+validation_00168,C039,NagySzakalD_2017,1,healthy,True,0.5591531,2
+validation_00169,C039,NagySzakalD_2017,0,ME/CFS,True,-0.8927443,1
+validation_00170,C039,NagySzakalD_2017,0,ME/CFS,True,-0.50198674,2
+validation_00171,C039,NagySzakalD_2017,1,healthy,True,0.21219276,2
+validation_00172,C039,NagySzakalD_2017,1,healthy,True,0.052236706,2
+validation_00173,C039,NagySzakalD_2017,1,healthy,True,1.2428162,2
+validation_00174,C039,NagySzakalD_2017,0,ME/CFS,True,0.10422355,2
+validation_00175,C039,NagySzakalD_2017,1,healthy,True,1.1237761,2
+validation_00176,C039,NagySzakalD_2017,0,ME/CFS,True,-0.16526556,1
+validation_00177,C039,NagySzakalD_2017,0,ME/CFS,True,-0.92646444,1
+validation_00178,C039,NagySzakalD_2017,1,healthy,True,0.53399354,2
+validation_00179,C039,NagySzakalD_2017,1,healthy,True,-0.7626902,2
+validation_00180,C039,NagySzakalD_2017,0,ME/CFS,True,0.124554515,2
+validation_00181,C039,NagySzakalD_2017,1,healthy,True,0.23102945,2
+validation_00182,C039,NagySzakalD_2017,1,healthy,True,-0.3031345,2
+validation_00183,C039,NagySzakalD_2017,0,ME/CFS,True,0.55254626,2
+validation_00184,C039,NagySzakalD_2017,0,ME/CFS,True,-0.3957643,1
+validation_00185,C039,NagySzakalD_2017,1,healthy,True,-0.17171109,2
+validation_00186,C039,NagySzakalD_2017,1,healthy,True,-0.17830604,2
+validation_00187,C039,NagySzakalD_2017,1,healthy,True,0.69381666,2
+validation_00188,C039,NagySzakalD_2017,1,healthy,True,0.9729788,2
+validation_00189,C039,NagySzakalD_2017,1,healthy,True,0.47973597,2
+validation_00190,C039,NagySzakalD_2017,0,ME/CFS,True,0.161725,2
+validation_00191,C039,NagySzakalD_2017,1,healthy,True,0.4550897,2
+validation_00192,C039,NagySzakalD_2017,1,healthy,True,-1.1803421,2
+validation_00193,C039,NagySzakalD_2017,0,ME/CFS,True,-0.48376364,1
+validation_00194,C039,NagySzakalD_2017,1,healthy,True,0.45522225,2
+validation_00195,C039,NagySzakalD_2017,0,ME/CFS,True,0.11398423,1
+validation_00196,C039,NagySzakalD_2017,0,ME/CFS,True,-0.477924,1
+validation_00197,C039,NagySzakalD_2017,0,ME/CFS,True,1.086529,2
+validation_00198,C039,NagySzakalD_2017,1,healthy,True,-1.1958029,1
+validation_00199,C039,NagySzakalD_2017,1,healthy,True,1.0501179,2
+validation_00200,C039,NagySzakalD_2017,1,healthy,True,0.81276006,2
+validation_00201,C039,NagySzakalD_2017,0,ME/CFS,True,-0.20725477,1
+validation_00202,C039,NagySzakalD_2017,1,healthy,True,0.23196654,2
+validation_00203,C039,NagySzakalD_2017,0,ME/CFS,True,-0.90972805,1
+validation_00204,C039,NagySzakalD_2017,0,ME/CFS,True,0.4750629,2
+validation_00205,C039,NagySzakalD_2017,1,healthy,True,0.019474804,2
+validation_00206,C039,NagySzakalD_2017,0,ME/CFS,True,0.5968343,2
+validation_00207,C039,NagySzakalD_2017,0,ME/CFS,True,-1.1492337,1
+validation_00208,C039,NagySzakalD_2017,1,healthy,True,0.21298473,2
+validation_00209,C039,NagySzakalD_2017,0,ME/CFS,True,-0.8570913,1
+validation_00210,C039,NagySzakalD_2017,0,ME/CFS,True,-0.8721267,1
+validation_00211,C039,NagySzakalD_2017,0,ME/CFS,True,0.24174169,2
+validation_00212,C039,NagySzakalD_2017,1,healthy,True,1.0145547,2
+validation_00213,C039,NagySzakalD_2017,1,healthy,True,0.7842646,2
+validation_00214,C039,NagySzakalD_2017,0,ME/CFS,True,0.04434499,2
+validation_00215,C039,NagySzakalD_2017,1,healthy,True,0.7292861,2
+validation_00216,C039,NagySzakalD_2017,0,ME/CFS,True,-1.0754095,2
+validation_00217,C039,NagySzakalD_2017,0,ME/CFS,True,-0.4422406,1
+validation_00218,C039,NagySzakalD_2017,0,ME/CFS,True,-0.54555905,1
+validation_00219,C039,NagySzakalD_2017,1,healthy,True,-0.826424,1
+validation_00220,C039,NagySzakalD_2017,1,healthy,True,-0.27500117,1
+validation_00221,C039,NagySzakalD_2017,0,ME/CFS,True,-2.3787036,1
+validation_00222,C039,NagySzakalD_2017,0,ME/CFS,True,-1.6448063,1
+validation_00223,C039,NagySzakalD_2017,0,ME/CFS,True,-2.1129847,1
+validation_00224,C039,NagySzakalD_2017,0,ME/CFS,True,-0.7973114,1
+validation_00225,C039,NagySzakalD_2017,1,healthy,True,-0.86591136,2
+validation_00226,C039,NagySzakalD_2017,1,healthy,True,0.43372226,2
+validation_00227,C039,NagySzakalD_2017,0,ME/CFS,True,0.42122948,2
+validation_00228,C039,NagySzakalD_2017,0,ME/CFS,True,-1.1397234,1
+validation_00229,C039,NagySzakalD_2017,1,healthy,True,-0.22395802,1
+validation_00230,C039,NagySzakalD_2017,0,ME/CFS,True,-0.06841838,2
+validation_00231,C039,NagySzakalD_2017,0,ME/CFS,True,-0.77181494,2
+validation_00232,C039,NagySzakalD_2017,1,healthy,True,0.8814111,2
+validation_00233,C039,NagySzakalD_2017,1,healthy,True,-0.7170223,1
+validation_00234,C039,NagySzakalD_2017,0,ME/CFS,True,-0.61106676,1
+validation_00235,C039,NagySzakalD_2017,0,ME/CFS,True,-0.6873063,1
+validation_00236,C039,NagySzakalD_2017,1,healthy,True,0.082829595,2
+validation_00237,C039,NagySzakalD_2017,1,healthy,True,-0.99550617,1
+validation_00238,C039,NagySzakalD_2017,1,healthy,True,-1.3630937,1
+validation_00239,C039,NagySzakalD_2017,1,healthy,True,0.5818365,2
+validation_00240,C039,NagySzakalD_2017,1,healthy,True,1.150215,2
+validation_00241,C039,NagySzakalD_2017,0,ME/CFS,True,0.1590308,1
+validation_00242,C039,NagySzakalD_2017,0,ME/CFS,True,-0.85308707,2
+validation_00243,C039,NagySzakalD_2017,0,ME/CFS,True,-0.6998415,1
+validation_00244,C039,NagySzakalD_2017,0,ME/CFS,True,0.22262023,2
+validation_00245,C039,NagySzakalD_2017,1,healthy,True,1.0509164,2
+validation_00246,C039,NagySzakalD_2017,1,healthy,True,-0.38370693,2
+validation_00247,C039,NagySzakalD_2017,0,ME/CFS,True,-0.31689352,2
+validation_00248,C039,NagySzakalD_2017,1,healthy,True,0.2067579,2
+validation_00249,C039,NagySzakalD_2017,1,healthy,True,1.574823,2
+validation_00250,C039,NagySzakalD_2017,0,ME/CFS,True,0.29118696,2
+validation_00251,C039,NagySzakalD_2017,1,healthy,True,-0.43245268,2
+validation_00252,C039,NagySzakalD_2017,1,healthy,True,0.44785842,2
+validation_00253,C039,NagySzakalD_2017,1,healthy,True,-0.560602,2
+validation_00254,C039,NagySzakalD_2017,1,healthy,True,-0.51416755,1
+validation_00255,C071,Zhang (2015),0,RA,True,-1.331506,2
+validation_00256,C071,Zhang (2015),0,RA,True,-2.4878726,1
+validation_00257,C071,Zhang (2015),0,RA,True,-1.4538618,1
+validation_00258,C071,Zhang (2015),0,RA,True,0.11396149,2
+validation_00259,C071,Zhang (2015),0,RA,True,0.7369726,2
+validation_00260,C071,Zhang (2015),0,RA,True,0.36522064,1
+validation_00261,C071,Zhang (2015),0,RA,True,-0.8628676,2
+validation_00262,C071,Zhang (2015),0,RA,True,-0.823015,1
+validation_00263,C071,Zhang (2015),0,RA,True,0.5557929,2
+validation_00264,C071,Zhang (2015),0,RA,True,-0.041889608,1
+validation_00265,C071,Zhang (2015),0,RA,True,0.72601247,2
+validation_00266,C071,Zhang (2015),0,RA,True,-0.32301992,2
+validation_00267,C071,Zhang (2015),0,RA,True,-0.9451339,2
+validation_00268,C071,Zhang (2015),0,RA,True,-0.7252108,1
+validation_00269,C071,Zhang (2015),0,RA,True,-0.15899217,2
+validation_00270,C071,Zhang (2015),1,healthy,True,-1.0281175,2
+validation_00271,C071,Zhang (2015),0,RA,True,-0.6383642,2
+validation_00272,C071,Zhang (2015),1,healthy,True,-0.16741198,2
+validation_00273,C071,Zhang (2015),0,RA,True,0.7044295,2
+validation_00274,C071,Zhang (2015),0,RA,True,-0.48934805,1
+validation_00275,C071,Zhang (2015),1,healthy,True,-0.43189752,1
+validation_00276,C071,Zhang (2015),0,RA,True,-1.1635737,1
+validation_00277,C071,Zhang (2015),0,RA,True,-0.4898522,1
+validation_00278,C071,Zhang (2015),0,RA,True,0.68931377,2
+validation_00279,C071,Zhang (2015),0,RA,True,0.9047322,2
+validation_00280,C071,Zhang (2015),1,healthy,True,0.12803498,1
+validation_00281,C071,Zhang (2015),0,RA,True,-0.5833334,2
+validation_00282,C071,Zhang (2015),0,RA,True,-1.5967687,2
+validation_00283,C071,Zhang (2015),0,RA,True,-1.1106683,1
+validation_00284,C071,Zhang (2015),0,RA,True,0.59879947,2
+validation_00285,C071,Zhang (2015),0,RA,True,0.6010786,2
+validation_00286,C071,Zhang (2015),0,RA,True,0.57398164,2
+validation_00287,C071,Zhang (2015),0,RA,True,0.6786505,2
+validation_00288,C071,Zhang (2015),0,RA,True,-1.7095753,2
+validation_00289,C071,Zhang (2015),0,RA,True,-2.775982,1
+validation_00290,C071,Zhang (2015),0,RA,True,-0.9340074,1
+validation_00291,C071,Zhang (2015),0,RA,True,0.2991406,2
+validation_00292,C071,Zhang (2015),0,RA,True,-0.91552913,2
+validation_00293,C071,Zhang (2015),1,healthy,True,0.31063294,2
+validation_00294,C071,Zhang (2015),0,RA,True,-1.4314435,2
+validation_00295,C071,Zhang (2015),0,RA,True,-0.5168908,2
+validation_00296,C071,Zhang (2015),0,RA,True,-0.31521517,1
+validation_00297,C071,Zhang (2015),0,RA,True,-2.288989,1
+validation_00298,C071,Zhang (2015),0,RA,True,0.055693775,2
+validation_00299,C071,Zhang (2015),0,RA,True,-3.269495,2
+validation_00300,C071,Zhang (2015),0,RA,True,0.015097618,1
+validation_00301,C071,Zhang (2015),0,RA,True,-0.70548284,1
+validation_00302,C071,Zhang (2015),1,healthy,True,0.50465983,2
+validation_00303,C071,Zhang (2015),0,RA,True,-0.1971066,2
+validation_00304,C071,Zhang (2015),0,RA,True,0.3495801,2
+validation_00305,C071,Zhang (2015),1,healthy,True,0.96988654,2
+validation_00306,C071,Zhang (2015),0,RA,True,-0.7320839,2
+validation_00307,C071,Zhang (2015),0,RA,True,-1.7252992,1
+validation_00308,C071,Zhang (2015),0,RA,True,-0.2687788,1
+validation_00309,C071,Zhang (2015),0,RA,True,-0.37562352,2
+validation_00310,C071,Zhang (2015),0,RA,True,0.28523815,2
+validation_00311,C071,Zhang (2015),1,healthy,True,-0.5791615,1
+validation_00312,C071,Zhang (2015),0,RA,True,-1.9955777,1
+validation_00313,C071,Zhang (2015),0,RA,True,-0.70371234,2
+validation_00314,C071,Zhang (2015),0,RA,True,0.35236835,2
+validation_00315,C071,Zhang (2015),0,RA,True,0.3571558,2
+validation_00316,C071,Zhang (2015),1,healthy,True,-1.2988096,1
+validation_00317,C071,Zhang (2015),0,RA,True,-0.109963775,2
+validation_00318,C071,Zhang (2015),0,RA,True,-1.1559706,2
+validation_00319,C071,Zhang (2015),0,RA,True,-1.3499533,1
+validation_00320,C071,Zhang (2015),1,healthy,True,0.107299566,2
+validation_00321,C071,Zhang (2015),0,RA,True,0.35734385,2
+validation_00322,C071,Zhang (2015),0,RA,True,0.5083511,2
+validation_00323,C071,Zhang (2015),0,RA,True,-0.015653998,2
+validation_00324,C071,Zhang (2015),0,RA,True,-1.2530061,1
+validation_00325,C071,Zhang (2015),0,RA,True,0.9461018,2
+validation_00326,C071,Zhang (2015),0,RA,True,-1.7518958,1
+validation_00327,C071,Zhang (2015),0,RA,True,0.13173525,2
+validation_00328,C071,Zhang (2015),0,RA,True,-0.36693585,2
+validation_00329,C071,Zhang (2015),0,RA,True,0.5893489,2
+validation_00330,C071,Zhang (2015),0,RA,True,-0.17206216,2
+validation_00331,C071,Zhang (2015),0,RA,True,-1.0435388,1
+validation_00332,C071,Zhang (2015),0,RA,True,-1.4806256,2
+validation_00333,C071,Zhang (2015),0,RA,True,-1.3980038,2
+validation_00334,C071,Zhang (2015),0,RA,True,0.4650287,2
+validation_00335,C071,Zhang (2015),1,healthy,True,-2.732038,1
+validation_00336,C071,Zhang (2015),0,RA,True,0.4633546,2
+validation_00337,C071,Zhang (2015),0,RA,True,-0.42408347,1
+validation_00338,C071,Zhang (2015),1,healthy,True,-2.7764778,2
+validation_00339,C071,Zhang (2015),0,RA,True,0.443137,2
+validation_00340,C071,Zhang (2015),0,RA,True,-3.53438,1
+validation_00341,C071,Zhang (2015),0,RA,True,-2.535129,1
+validation_00342,C071,Zhang (2015),0,RA,True,0.07723275,2
+validation_00343,C071,Zhang (2015),1,healthy,True,-0.15683126,2
+validation_00344,C071,Zhang (2015),0,RA,True,-1.6755525,1
+validation_00345,C071,Zhang (2015),0,RA,True,0.20833302,2
+validation_00346,C071,Zhang (2015),0,RA,True,0.79685754,2
+validation_00347,C071,Zhang (2015),1,healthy,True,0.4968401,2
+validation_00348,C071,Zhang (2015),0,RA,True,-1.1231083,1
+validation_00349,C071,Zhang (2015),0,RA,True,-0.5053332,2
+validation_00350,C071,Zhang (2015),0,RA,True,-0.9398509,1
+validation_00351,C071,Zhang (2015),0,RA,True,0.40332106,2
+validation_00352,C071,Zhang (2015),0,RA,True,0.8360579,2
+validation_00353,C071,Zhang (2015),0,RA,True,-0.75753677,2
+validation_00354,C071,Zhang (2015),0,RA,True,0.48922935,2
+validation_00355,C071,Zhang (2015),0,RA,True,1.5539889,2
+validation_00356,C071,Zhang (2015),0,RA,True,0.0045818985,2
+validation_00357,C071,Zhang (2015),0,RA,True,-1.0538388,1
+validation_00358,C071,Zhang (2015),0,RA,True,1.5659006,2
+validation_00359,C071,Zhang (2015),0,RA,True,-0.652187,2
+validation_00360,C071,Zhang (2015),0,RA,True,-0.70525706,2
+validation_00361,C071,Zhang (2015),0,RA,True,-0.22029102,2
+validation_00362,C071,Zhang (2015),1,healthy,True,-1.1927176,1
+validation_00363,C071,Zhang (2015),1,healthy,True,-0.45384777,1
+validation_00364,C071,Zhang (2015),0,RA,True,-1.3696221,1
+validation_00365,C071,Zhang (2015),1,healthy,True,0.16536653,2
+validation_00366,C071,Zhang (2015),1,healthy,True,0.13834006,2
+validation_00367,C071,Zhang (2015),1,healthy,True,0.5176096,2
+validation_00368,C071,Zhang (2015),1,healthy,True,-0.22336954,2
+validation_00369,C071,Zhang (2015),1,healthy,True,-0.5030854,2
+validation_00370,C071,Zhang (2015),1,healthy,True,-1.3576972,2
+validation_00371,C071,Zhang (2015),1,healthy,True,-0.36246747,2
+validation_00372,C071,Zhang (2015),1,healthy,True,0.79204595,2
+validation_00373,C071,Zhang (2015),1,healthy,True,0.084412724,1
+validation_00374,C071,Zhang (2015),1,healthy,True,0.049891353,2
+validation_00375,C071,Zhang (2015),1,healthy,True,-1.2969861,1
+validation_00376,C071,Zhang (2015),0,RA,True,1.3098446,2
+validation_00377,C071,Zhang (2015),1,healthy,True,-0.7553295,2
+validation_00378,C071,Zhang (2015),1,healthy,True,-0.8881768,2
+validation_00379,C071,Zhang (2015),1,healthy,True,-0.95329964,1
+validation_00380,C071,Zhang (2015),1,healthy,True,0.30207834,2
+validation_00381,C071,Zhang (2015),1,healthy,True,-0.50314295,1
+validation_00382,C071,Zhang (2015),1,healthy,True,0.32172516,2
+validation_00383,C071,Zhang (2015),1,healthy,True,0.89400095,2
+validation_00384,C071,Zhang (2015),1,healthy,True,-1.0234728,2
+validation_00385,C071,Zhang (2015),1,healthy,True,0.3697622,2
+validation_00386,C071,Zhang (2015),1,healthy,True,-0.030088603,2
+validation_00387,C071,Zhang (2015),1,healthy,True,-0.8919071,2
+validation_00388,C071,Zhang (2015),1,healthy,True,1.1499181,2
+validation_00389,C071,Zhang (2015),0,RA,True,-0.9131595,1
+validation_00390,C071,Zhang (2015),1,healthy,True,0.5325989,1
+validation_00391,C071,Zhang (2015),0,RA,True,0.6877135,2
+validation_00392,C071,Zhang (2015),0,RA,True,0.44689018,2
+validation_00393,C071,Zhang (2015),1,healthy,True,0.36480367,2
+validation_00394,C071,Zhang (2015),1,healthy,True,0.41713995,2
+validation_00395,C071,Zhang (2015),1,healthy,True,-0.8479506,2
+validation_00396,C071,Zhang (2015),0,RA,True,-1.2690927,1
+validation_00397,C071,Zhang (2015),0,RA,True,-0.661739,2
+validation_00398,C071,Zhang (2015),1,healthy,True,-0.46615344,1
+validation_00399,C071,Zhang (2015),1,healthy,True,0.53460765,2
+validation_00400,C071,Zhang (2015),1,healthy,True,-0.02360785,2
+validation_00401,C071,Zhang (2015),1,healthy,True,0.7065547,2
+validation_00402,C071,Zhang (2015),0,RA,True,0.5898706,2
+validation_00403,C071,Zhang (2015),1,healthy,True,-0.20732987,2
+validation_00404,C071,Zhang (2015),1,healthy,True,-1.7516326,1
+validation_00405,C071,Zhang (2015),1,healthy,True,-1.5096854,1
+validation_00406,C071,Zhang (2015),1,healthy,True,0.65634,2
+validation_00407,C071,Zhang (2015),1,healthy,True,0.631832,2
+validation_00408,C071,Zhang (2015),1,healthy,True,0.44296414,2
+validation_00409,C071,Zhang (2015),1,healthy,True,-1.5856766,2
+validation_00410,C071,Zhang (2015),1,healthy,True,-0.01790008,2
+validation_00411,C071,Zhang (2015),1,healthy,True,-0.9742216,1
+validation_00412,C071,Zhang (2015),1,healthy,True,-0.19309372,2
+validation_00413,C071,Zhang (2015),1,healthy,True,0.53349185,2
+validation_00414,C071,Zhang (2015),0,RA,True,-0.6575645,2
+validation_00415,C071,Zhang (2015),1,healthy,True,0.71253496,2
+validation_00416,C071,Zhang (2015),1,healthy,True,-0.566212,1
+validation_00417,C071,Zhang (2015),1,healthy,True,-1.7950352,1
+validation_00418,C068,Yu (2015),0,CRC;T2D,True,-3.2301397,2
+validation_00419,C068,Yu (2015),0,CRC,True,-3.9140968,1
+validation_00420,C068,Yu (2015),0,CRC,True,-3.0643878,2
+validation_00421,C068,Yu (2015),0,CRC,True,-3.5257244,1
+validation_00422,C068,Yu (2015),0,CRC,True,-2.890718,2
+validation_00423,C068,Yu (2015),0,CRC,True,-1.0840739,1
+validation_00424,C068,Yu (2015),0,CRC,True,-1.4085639,1
+validation_00425,C068,Yu (2015),0,CRC,True,-3.6686726,1
+validation_00426,C068,Yu (2015),1,healthy,True,-1.3838798,2
+validation_00427,C068,Yu (2015),0,CRC;T2D,True,-2.6445541,1
+validation_00428,C068,Yu (2015),1,healthy,True,-1.2574288,1
+validation_00429,C068,Yu (2015),0,CRC;T2D,True,-2.3394103,2
+validation_00430,C068,Yu (2015),0,CRC,True,-0.231624,2
+validation_00431,C068,Yu (2015),0,CRC;T2D,True,-6.046131,2
+validation_00432,C068,Yu (2015),0,CRC,True,-2.2771416,1
+validation_00433,C068,Yu (2015),0,CRC,True,-2.5529556,1
+validation_00434,C068,Yu (2015),0,CRC;T2D,True,-1.332312,1
+validation_00435,C068,Yu (2015),0,CRC;T2D,True,-2.2915053,2
+validation_00436,C068,Yu (2015),1,healthy,True,-1.1961688,1
+validation_00437,C068,Yu (2015),0,CRC,True,-0.7326436,1
+validation_00438,C068,Yu (2015),1,healthy,True,-1.1596959,1
+validation_00439,C068,Yu (2015),0,CRC,True,-0.2985627,1
+validation_00440,C068,Yu (2015),0,CRC;T2D,True,-4.491768,2
+validation_00441,C068,Yu (2015),0,CRC,True,-0.8045858,1
+validation_00442,C068,Yu (2015),1,healthy,True,-1.9748923,1
+validation_00443,C068,Yu (2015),0,CRC,True,-2.2081008,1
+validation_00444,C068,Yu (2015),0,CRC,True,-4.105502,2
+validation_00445,C068,Yu (2015),0,CRC,True,-1.7931908,2
+validation_00446,C068,Yu (2015),0,CRC,True,-3.5708375,1
+validation_00447,C068,Yu (2015),0,CRC;T2D,True,-0.7931329,2
+validation_00448,C068,Yu (2015),0,CRC,True,-0.49798125,1
+validation_00449,C068,Yu (2015),0,CRC;T2D,True,-3.4098654,1
+validation_00450,C068,Yu (2015),1,healthy,True,-1.2743108,1
+validation_00451,C068,Yu (2015),0,CRC,True,-1.4127821,2
+validation_00452,C068,Yu (2015),0,CRC;T2D,True,-3.2270236,1
+validation_00453,C068,Yu (2015),0,CRC;T2D,True,-0.97461855,2
+validation_00454,C068,Yu (2015),0,CRC;T2D,True,-1.4297433,1
+validation_00455,C068,Yu (2015),0,CRC;T2D,True,-3.1506705,2
+validation_00456,C068,Yu (2015),0,CRC;T2D,True,-3.4949098,2
+validation_00457,C068,Yu (2015),0,CRC,True,-2.1977816,1
+validation_00458,C068,Yu (2015),0,CRC;T2D,True,-0.9578985,2
+validation_00459,C068,Yu (2015),0,CRC,True,-2.1942825,1
+validation_00460,C068,Yu (2015),0,CRC,True,-2.5128202,2
+validation_00461,C068,Yu (2015),0,CRC;T2D,True,-1.1656893,2
+validation_00462,C068,Yu (2015),0,CRC,True,-1.1629301,1
+validation_00463,C068,Yu (2015),0,CRC;T2D,True,-0.53223,2
+validation_00464,C068,Yu (2015),0,CRC,True,-3.6443691,2
+validation_00465,C068,Yu (2015),1,healthy,True,0.124102235,2
+validation_00466,C068,Yu (2015),1,healthy,True,-1.4379302,1
+validation_00467,C068,Yu (2015),1,healthy,True,-1.1106706,1
+validation_00468,C068,Yu (2015),1,healthy,True,-0.649246,2
+validation_00469,C068,Yu (2015),1,healthy,True,-0.08263278,2
+validation_00470,C068,Yu (2015),1,healthy,True,-1.3667763,1
+validation_00471,C068,Yu (2015),1,healthy,True,-0.85756385,1
+validation_00472,C068,Yu (2015),1,healthy,True,-1.0624932,2
+validation_00473,C068,Yu (2015),1,healthy,True,0.09571564,2
+validation_00474,C068,Yu (2015),0,CRC;T2D,True,-4.345751,1
+validation_00475,C068,Yu (2015),1,healthy,True,-0.48648858,2
+validation_00476,C068,Yu (2015),1,healthy,True,-0.85256755,1
+validation_00477,C068,Yu (2015),1,healthy,True,-1.5868834,1
+validation_00478,C068,Yu (2015),1,healthy,True,0.2519533,2
+validation_00479,C068,Yu (2015),1,healthy,True,-0.13939005,2
+validation_00480,C068,Yu (2015),1,healthy,True,-1.1138223,2
+validation_00481,C068,Yu (2015),1,healthy,True,-0.30191666,2
+validation_00482,C068,Yu (2015),1,healthy,True,0.8731786,2
+validation_00483,C068,Yu (2015),1,healthy,True,-0.29468012,1
+validation_00484,C068,Yu (2015),1,healthy,True,-0.99846566,1
+validation_00485,C068,Yu (2015),1,healthy,True,-0.053933024,2
+validation_00486,C068,Yu (2015),1,healthy,True,1.0376409,2
+validation_00487,C068,Yu (2015),1,healthy,True,-3.0874214,2
+validation_00488,C068,Yu (2015),1,healthy,True,-1.0411688,2
+validation_00489,C068,Yu (2015),1,healthy,True,0.11857456,2
+validation_00490,C068,Yu (2015),1,healthy,True,-1.0178622,1
+validation_00491,C068,Yu (2015),1,healthy,True,-0.9159106,1
+validation_00492,C068,Yu (2015),1,healthy,True,-0.42944807,2
+validation_00493,C068,Yu (2015),1,healthy,True,-1.9592069,1
+validation_00494,C068,Yu (2015),1,healthy,True,-1.1822249,1
+validation_00495,C068,Yu (2015),1,healthy,True,-0.29735595,2
+validation_00496,C068,Yu (2015),1,healthy,True,-1.3628296,1
+validation_00497,C068,Yu (2015),1,healthy,True,-2.3907423,1
+validation_00498,C068,Yu (2015),1,healthy,True,-0.32147455,2
+validation_00499,C068,Yu (2015),1,healthy,True,0.11596051,2
+validation_00500,C068,Yu (2015),1,healthy,True,0.23121393,2
+validation_00501,C068,Yu (2015),1,healthy,True,-0.3448845,2
+validation_00502,C068,Yu (2015),1,healthy,True,0.28689644,2
+validation_00503,C068,Yu (2015),1,healthy,True,0.07360515,2
+validation_00504,C068,Yu (2015),1,healthy,True,-1.4252807,2
+validation_00505,C068,Yu (2015),1,healthy,True,-0.23324955,2
+validation_00506,C068,Yu (2015),1,healthy,True,0.6096715,2
+validation_00507,C068,Yu (2015),1,healthy,True,0.33951747,2
+validation_00508,C068,Yu (2015),1,healthy,True,0.051291317,2
+validation_00509,C068,Yu (2015),1,healthy,True,0.34993023,2
+validation_00510,C068,Yu (2015),1,healthy,True,-2.1452413,1
+validation_00511,C068,Yu (2015),1,healthy,True,-1.6478239,1
+validation_00512,C068,Yu (2015),0,CRC,True,-1.7623857,1
+validation_00513,C068,Yu (2015),0,CRC,True,-3.719984,1
+validation_00514,C068,Yu (2015),0,CRC;T2D,True,-2.4161658,2
+validation_00515,C068,Yu (2015),0,CRC,True,-3.7366247,1
+validation_00516,C068,Yu (2015),0,CRC;T2D,True,-3.6970677,1
+validation_00517,C068,Yu (2015),0,CRC,True,-2.534052,1
+validation_00518,C068,Yu (2015),0,CRC,True,-1.7053093,1
+validation_00519,C068,Yu (2015),0,CRC,True,0.024531215,1
+validation_00520,C068,Yu (2015),0,CRC;T2D,True,-2.2920609,1
+validation_00521,C068,Yu (2015),0,CRC,True,-1.7725209,1
+validation_00522,C068,Yu (2015),0,CRC,True,-2.522356,1
+validation_00523,C068,Yu (2015),0,CRC,True,0.41636854,2
+validation_00524,C068,Yu (2015),0,CRC;T2D,True,-4.5831327,1
+validation_00525,C068,Yu (2015),0,CRC,True,-3.481896,1
+validation_00526,C068,Yu (2015),0,CRC,True,-1.1614339,1
+validation_00527,C068,Yu (2015),0,CRC;T2D,True,-2.6400895,2
+validation_00528,C068,Yu (2015),0,CRC;T2D,True,-0.3122518,2
+validation_00529,C068,Yu (2015),0,CRC,True,-1.5494457,2
+validation_00530,C068,Yu (2015),0,CRC;T2D,True,-1.8569871,2
+validation_00531,C068,Yu (2015),0,CRC;T2D,True,-5.0779066,1
+validation_00532,C068,Yu (2015),0,CRC,True,-4.088478,1
+validation_00533,C068,Yu (2015),0,CRC,True,-2.5536819,1
+validation_00534,C068,Yu (2015),0,CRC;T2D,True,-2.6693597,2
+validation_00535,C068,Yu (2015),0,CRC,True,-1.9563438,1
+validation_00536,C068,Yu (2015),0,CRC,True,-4.697157,1
+validation_00537,C068,Yu (2015),0,CRC,True,-2.5351415,1
+validation_00538,C068,Yu (2015),0,CRC,True,-1.2528471,2
+validation_00539,C068,Yu (2015),0,CRC,True,-2.2163544,1
+validation_00540,C068,Yu (2015),0,CRC,True,-1.9770178,1
+validation_00541,C068,Yu (2015),1,healthy,True,1.0040488,2
+validation_00542,C068,Yu (2015),1,healthy,True,-1.814988,1
+validation_00543,C068,Yu (2015),0,CRC,True,-1.3650228,2
+validation_00544,C068,Yu (2015),0,CRC;T2D,True,-0.71016943,2
+validation_00545,C068,Yu (2015),0,CRC;T2D,True,-5.9555264,1
+validation_00546,C056,Ventura (2019),0,MS,True,0.3938289,2
+validation_00547,C056,Ventura (2019),0,MS,True,-1.8529161,1
+validation_00548,C056,Ventura (2019),0,MS,True,-3.094994,1
+validation_00549,C056,Ventura (2019),0,MS,True,0.2015828,1
+validation_00550,C056,Ventura (2019),0,MS,True,-0.58044434,1
+validation_00551,C056,Ventura (2019),0,MS,True,-0.5941713,2
+validation_00552,C056,Ventura (2019),0,MS,True,-0.25049865,1
+validation_00553,C056,Ventura (2019),0,MS,True,-0.53570414,1
+validation_00554,C056,Ventura (2019),0,MS,True,0.68507904,2
+validation_00555,C056,Ventura (2019),0,MS,True,0.7304841,2
+validation_00556,C056,Ventura (2019),0,MS,True,-0.7730988,1
+validation_00557,C056,Ventura (2019),0,MS,True,0.29695675,2
+validation_00558,C056,Ventura (2019),0,MS,True,-2.0283532,1
+validation_00559,C056,Ventura (2019),0,MS,True,-1.2206484,1
+validation_00560,C056,Ventura (2019),0,MS,True,0.46464998,2
+validation_00561,C056,Ventura (2019),0,MS,True,0.37092316,2
+validation_00562,C056,Ventura (2019),0,MS,True,-0.30713552,1
+validation_00563,C056,Ventura (2019),0,MS,True,1.6039585,2
+validation_00564,C056,Ventura (2019),0,MS,True,1.0875852,2
+validation_00565,C056,Ventura (2019),0,MS,True,0.064686716,2
+validation_00566,C056,Ventura (2019),0,MS,True,-1.057143,1
+validation_00567,C056,Ventura (2019),0,MS,True,-1.5803019,1
+validation_00568,C056,Ventura (2019),0,MS,True,0.738677,2
+validation_00569,C056,Ventura (2019),0,MS,True,-1.3962935,1
+validation_00570,C056,Ventura (2019),1,healthy,True,-0.015874058,2
+validation_00571,C056,Ventura (2019),1,healthy,True,1.9112989,2
+validation_00572,C056,Ventura (2019),1,healthy,True,0.4894918,1
+validation_00573,C056,Ventura (2019),1,healthy,True,-0.14181578,2
+validation_00574,C056,Ventura (2019),1,healthy,True,0.64668405,2
+validation_00575,C056,Ventura (2019),1,healthy,True,-0.11684343,2
+validation_00576,C056,Ventura (2019),1,healthy,True,0.6332563,2
+validation_00577,C056,Ventura (2019),1,healthy,True,-0.36203808,1
+validation_00578,C056,Ventura (2019),1,healthy,True,-0.90668595,2
+validation_00579,C056,Ventura (2019),1,healthy,True,1.9022189,2
+validation_00580,C056,Ventura (2019),1,healthy,True,0.3737511,2
+validation_00581,C056,Ventura (2019),1,healthy,True,0.5436872,2
+validation_00582,C056,Ventura (2019),1,healthy,True,1.6327667,2
+validation_00583,C056,Ventura (2019),1,healthy,True,-0.46526682,1
+validation_00584,C056,Ventura (2019),1,healthy,True,0.75237805,2
+validation_00585,C056,Ventura (2019),1,healthy,True,1.35907,2
+validation_00586,C056,Ventura (2019),1,healthy,True,0.6784104,2
+validation_00587,C056,Ventura (2019),1,healthy,True,0.99689585,2
+validation_00588,C056,Ventura (2019),1,healthy,True,-0.6865765,1
+validation_00589,C056,Ventura (2019),1,healthy,True,0.90805244,1
+validation_00590,C056,Ventura (2019),1,healthy,True,0.4943908,2
+validation_00591,C056,Ventura (2019),1,healthy,True,0.08423829,2
+validation_00592,C056,Ventura (2019),1,healthy,True,0.6082909,2
+validation_00593,C056,Ventura (2019),1,healthy,True,0.7694477,2
+validation_00594,C048,Schirmer (2016),1,healthy,True,1.8132242,2
+validation_00595,C048,Schirmer (2016),1,healthy,True,2.2379394,2
+validation_00596,C048,Schirmer (2016),1,healthy,True,0.9354991,2
+validation_00597,C048,Schirmer (2016),1,healthy,True,1.6986564,2
+validation_00598,C048,Schirmer (2016),1,healthy,True,2.185978,2
+validation_00599,C048,Schirmer (2016),1,healthy,True,1.4379809,2
+validation_00600,C048,Schirmer (2016),1,healthy,True,2.452742,2
+validation_00601,C048,Schirmer (2016),1,healthy,True,1.5356594,2
+validation_00602,C048,Schirmer (2016),1,healthy,True,2.1177626,2
+validation_00603,C048,Schirmer (2016),1,healthy,True,-0.36302793,1
+validation_00604,C048,Schirmer (2016),1,healthy,True,1.2275043,2
+validation_00605,C048,Schirmer (2016),1,healthy,True,2.950869,2
+validation_00606,C048,Schirmer (2016),1,healthy,True,1.5023311,2
+validation_00607,C048,Schirmer (2016),1,healthy,True,1.4438715,2
+validation_00608,C048,Schirmer (2016),1,healthy,True,1.6913512,1
+validation_00609,C048,Schirmer (2016),1,healthy,True,0.43786556,2
+validation_00610,C048,Schirmer (2016),1,healthy,True,0.8456274,1
+validation_00611,C048,Schirmer (2016),1,healthy,True,1.7569975,2
+validation_00612,C048,Schirmer (2016),1,healthy,True,1.5671746,2
+validation_00613,C048,Schirmer (2016),1,healthy,True,2.591374,2
+validation_00614,C048,Schirmer (2016),1,healthy,True,2.3374124,2
+validation_00615,C048,Schirmer (2016),1,healthy,True,2.589857,2
+validation_00616,C048,Schirmer (2016),1,healthy,True,0.9687117,2
+validation_00617,C048,Schirmer (2016),1,healthy,True,1.4084121,2
+validation_00618,C048,Schirmer (2016),1,healthy,True,1.565405,2
+validation_00619,C048,Schirmer (2016),1,healthy,True,2.2260342,2
+validation_00620,C048,Schirmer (2016),1,healthy,True,2.5041857,2
+validation_00621,C048,Schirmer (2016),1,healthy,True,1.1419312,2
+validation_00622,C048,Schirmer (2016),1,healthy,True,2.648582,2
+validation_00623,C048,Schirmer (2016),1,healthy,True,1.312279,2
+validation_00624,C048,Schirmer (2016),1,healthy,True,-0.04673773,1
+validation_00625,C048,Schirmer (2016),1,healthy,True,2.0626292,2
+validation_00626,C048,Schirmer (2016),1,healthy,True,1.1555382,2
+validation_00627,C048,Schirmer (2016),1,healthy,True,1.5390623,2
+validation_00628,C048,Schirmer (2016),1,healthy,True,1.9523202,2
+validation_00629,C048,Schirmer (2016),1,healthy,True,2.034217,2
+validation_00630,C048,Schirmer (2016),1,healthy,True,1.0390155,2
+validation_00631,C048,Schirmer (2016),1,healthy,True,1.4185423,2
+validation_00632,C048,Schirmer (2016),1,healthy,True,1.1104805,2
+validation_00633,C048,Schirmer (2016),1,healthy,True,2.3517814,2
+validation_00634,C048,Schirmer (2016),1,healthy,True,2.0166874,2
+validation_00635,C048,Schirmer (2016),1,healthy,True,1.222794,2
+validation_00636,C048,Schirmer (2016),1,healthy,True,0.31325257,1
+validation_00637,C048,Schirmer (2016),1,healthy,True,3.0969548,2
+validation_00638,C048,Schirmer (2016),1,healthy,True,0.78535736,2
+validation_00639,C048,Schirmer (2016),1,healthy,True,1.53818,2
+validation_00640,C048,Schirmer (2016),1,healthy,True,0.6860323,1
+validation_00641,C048,Schirmer (2016),1,healthy,True,2.1204271,2
+validation_00642,C048,Schirmer (2016),1,healthy,True,0.39169106,1
+validation_00643,C048,Schirmer (2016),1,healthy,True,0.4618932,1
+validation_00644,C048,Schirmer (2016),1,healthy,True,1.696854,2
+validation_00645,C048,Schirmer (2016),1,healthy,True,0.6384641,2
+validation_00646,C048,Schirmer (2016),1,healthy,True,1.0305334,2
+validation_00647,C048,Schirmer (2016),1,healthy,True,1.5301701,2
+validation_00648,C048,Schirmer (2016),1,healthy,True,2.3429685,2
+validation_00649,C048,Schirmer (2016),1,healthy,True,1.460252,2
+validation_00650,C048,Schirmer (2016),1,healthy,True,2.3668318,2
+validation_00651,C048,Schirmer (2016),1,healthy,True,1.4650141,2
+validation_00652,C048,Schirmer (2016),1,healthy,True,0.34242627,2
+validation_00653,C048,Schirmer (2016),1,healthy,True,-3.0289369,1
+validation_00654,C048,Schirmer (2016),1,healthy,True,1.508825,2
+validation_00655,C048,Schirmer (2016),1,healthy,True,1.4737445,2
+validation_00656,C048,Schirmer (2016),1,healthy,True,2.6099691,2
+validation_00657,C048,Schirmer (2016),1,healthy,True,1.4026327,2
+validation_00658,C048,Schirmer (2016),1,healthy,True,1.7214136,2
+validation_00659,C048,Schirmer (2016),1,healthy,True,2.4488583,2
+validation_00660,C048,Schirmer (2016),1,healthy,True,1.3132156,1
+validation_00661,C048,Schirmer (2016),1,healthy,True,1.6356468,2
+validation_00662,C048,Schirmer (2016),1,healthy,True,2.8107195,2
+validation_00663,C048,Schirmer (2016),1,healthy,True,1.7743195,2
+validation_00664,C048,Schirmer (2016),1,healthy,True,1.6400357,2
+validation_00665,C048,Schirmer (2016),1,healthy,True,0.70063484,2
+validation_00666,C048,Schirmer (2016),1,healthy,True,0.112253815,2
+validation_00667,C048,Schirmer (2016),1,healthy,True,1.0671544,2
+validation_00668,C048,Schirmer (2016),1,healthy,True,1.8982482,2
+validation_00669,C048,Schirmer (2016),1,healthy,True,0.9315699,2
+validation_00670,C048,Schirmer (2016),1,healthy,True,1.1398933,2
+validation_00671,C048,Schirmer (2016),1,healthy,True,1.3129188,2
+validation_00672,C048,Schirmer (2016),1,healthy,True,2.167872,2
+validation_00673,C048,Schirmer (2016),1,healthy,True,2.5127425,2
+validation_00674,C048,Schirmer (2016),1,healthy,True,0.9823343,1
+validation_00675,C048,Schirmer (2016),1,healthy,True,1.7046272,2
+validation_00676,C048,Schirmer (2016),1,healthy,True,0.9757907,1
+validation_00677,C048,Schirmer (2016),1,healthy,True,3.0928411,2
+validation_00678,C048,Schirmer (2016),1,healthy,True,1.2664454,2
+validation_00679,C048,Schirmer (2016),1,healthy,True,1.7915256,2
+validation_00680,C048,Schirmer (2016),1,healthy,True,1.8172401,2
+validation_00681,C048,Schirmer (2016),1,healthy,True,2.261477,2
+validation_00682,C048,Schirmer (2016),1,healthy,True,0.75528014,2
+validation_00683,C048,Schirmer (2016),1,healthy,True,2.878334,2
+validation_00684,C048,Schirmer (2016),1,healthy,True,1.5209882,2
+validation_00685,C048,Schirmer (2016),1,healthy,True,1.6179615,2
+validation_00686,C048,Schirmer (2016),1,healthy,True,1.5026991,2
+validation_00687,C048,Schirmer (2016),1,healthy,True,2.2216716,2
+validation_00688,C048,Schirmer (2016),1,healthy,True,1.6210445,2
+validation_00689,C048,Schirmer (2016),1,healthy,True,1.6825094,2
+validation_00690,C048,Schirmer (2016),1,healthy,True,2.173396,2
+validation_00691,C048,Schirmer (2016),1,healthy,True,1.0532129,2
+validation_00692,C048,Schirmer (2016),1,healthy,True,1.412694,2
+validation_00693,C048,Schirmer (2016),1,healthy,True,0.59823465,2
+validation_00694,C048,Schirmer (2016),1,healthy,True,1.9062585,2
+validation_00695,C048,Schirmer (2016),1,healthy,True,1.9252995,2
+validation_00696,C048,Schirmer (2016),1,healthy,True,1.0755789,2
+validation_00697,C048,Schirmer (2016),1,healthy,True,1.6130718,2
+validation_00698,C048,Schirmer (2016),1,healthy,True,3.07584,2
+validation_00699,C048,Schirmer (2016),1,healthy,True,0.798863,2
+validation_00700,C048,Schirmer (2016),1,healthy,True,1.5219411,2
+validation_00701,C048,Schirmer (2016),1,healthy,True,0.7149466,1
+validation_00702,C048,Schirmer (2016),1,healthy,True,0.8280332,2
+validation_00703,C048,Schirmer (2016),1,healthy,True,2.0223675,2
+validation_00704,C048,Schirmer (2016),1,healthy,True,1.6223294,2
+validation_00705,C048,Schirmer (2016),1,healthy,True,1.2471082,2
+validation_00706,C048,Schirmer (2016),1,healthy,True,1.5909086,2
+validation_00707,C048,Schirmer (2016),1,healthy,True,1.342108,2
+validation_00708,C048,Schirmer (2016),1,healthy,True,1.0150278,1
+validation_00709,C048,Schirmer (2016),1,healthy,True,1.0918742,2
+validation_00710,C048,Schirmer (2016),1,healthy,True,-0.614396,1
+validation_00711,C048,Schirmer (2016),1,healthy,True,1.4948062,2
+validation_00712,C048,Schirmer (2016),1,healthy,True,2.2413273,2
+validation_00713,C048,Schirmer (2016),1,healthy,True,2.9888206,2
+validation_00714,C048,Schirmer (2016),1,healthy,True,1.044126,2
+validation_00715,C048,Schirmer (2016),1,healthy,True,1.903874,2
+validation_00716,C048,Schirmer (2016),1,healthy,True,2.587122,2
+validation_00717,C048,Schirmer (2016),1,healthy,True,0.22820798,1
+validation_00718,C048,Schirmer (2016),1,healthy,True,2.5881867,2
+validation_00719,C048,Schirmer (2016),1,healthy,True,1.9105136,2
+validation_00720,C048,Schirmer (2016),1,healthy,True,1.1581384,2
+validation_00721,C048,Schirmer (2016),1,healthy,True,2.640481,2
+validation_00722,C048,Schirmer (2016),1,healthy,True,1.7892685,2
+validation_00723,C048,Schirmer (2016),1,healthy,True,1.4767872,2
+validation_00724,C048,Schirmer (2016),1,healthy,True,0.8280842,2
+validation_00725,C048,Schirmer (2016),1,healthy,True,2.029336,2
+validation_00726,C048,Schirmer (2016),1,healthy,True,1.9713914,2
+validation_00727,C048,Schirmer (2016),1,healthy,True,2.0916386,2
+validation_00728,C048,Schirmer (2016),1,healthy,True,0.35653687,2
+validation_00729,C048,Schirmer (2016),1,healthy,True,2.0153446,2
+validation_00730,C048,Schirmer (2016),1,healthy,True,2.3193927,2
+validation_00731,C048,Schirmer (2016),1,healthy,True,-2.0412154,1
+validation_00732,C048,Schirmer (2016),1,healthy,True,0.4932958,1
+validation_00733,C048,Schirmer (2016),1,healthy,True,1.6264001,2
+validation_00734,C048,Schirmer (2016),1,healthy,True,2.6103597,2
+validation_00735,C048,Schirmer (2016),1,healthy,True,1.5818145,2
+validation_00736,C048,Schirmer (2016),1,healthy,True,2.1419497,2
+validation_00737,C048,Schirmer (2016),1,healthy,True,2.5717945,2
+validation_00738,C048,Schirmer (2016),1,healthy,True,1.1739795,2
+validation_00739,C048,Schirmer (2016),1,healthy,True,2.7086987,2
+validation_00740,C048,Schirmer (2016),1,healthy,True,0.32475555,2
+validation_00741,C048,Schirmer (2016),1,healthy,True,1.1374823,2
+validation_00742,C048,Schirmer (2016),1,healthy,True,1.3261027,2
+validation_00743,C048,Schirmer (2016),1,healthy,True,1.7506922,2
+validation_00744,C048,Schirmer (2016),1,healthy,True,0.59990233,2
+validation_00745,C048,Schirmer (2016),1,healthy,True,1.8726683,2
+validation_00746,C048,Schirmer (2016),1,healthy,True,0.44707102,1
+validation_00747,C048,Schirmer (2016),1,healthy,True,2.5585198,2
+validation_00748,C048,Schirmer (2016),1,healthy,True,-0.7075932,1
+validation_00749,C048,Schirmer (2016),1,healthy,True,1.1104014,2
+validation_00750,C048,Schirmer (2016),1,healthy,True,1.0923893,1
+validation_00751,C048,Schirmer (2016),1,healthy,True,-1.8491994,1
+validation_00752,C048,Schirmer (2016),1,healthy,True,1.1709759,2
+validation_00753,C048,Schirmer (2016),1,healthy,True,1.8728665,2
+validation_00754,C048,Schirmer (2016),1,healthy,True,1.6004636,2
+validation_00755,C048,Schirmer (2016),1,healthy,True,0.7945775,2
+validation_00756,C048,Schirmer (2016),1,healthy,True,2.3651261,2
+validation_00757,C048,Schirmer (2016),1,healthy,True,1.4688852,2
+validation_00758,C048,Schirmer (2016),1,healthy,True,0.04760483,1
+validation_00759,C048,Schirmer (2016),1,healthy,True,1.5271287,2
+validation_00760,C048,Schirmer (2016),1,healthy,True,1.7938486,2
+validation_00761,C048,Schirmer (2016),1,healthy,True,-0.8678657,1
+validation_00762,C048,Schirmer (2016),1,healthy,True,0.5569866,2
+validation_00763,C048,Schirmer (2016),1,healthy,True,1.9815501,2
+validation_00764,C048,Schirmer (2016),1,healthy,True,1.2795671,2
+validation_00765,C048,Schirmer (2016),1,healthy,True,0.9485971,1
+validation_00766,C048,Schirmer (2016),1,healthy,True,1.9752795,2
+validation_00767,C048,Schirmer (2016),1,healthy,True,1.3741064,1
+validation_00768,C048,Schirmer (2016),1,healthy,True,2.0426645,2
+validation_00769,C048,Schirmer (2016),1,healthy,True,-0.04724431,1
+validation_00770,C048,Schirmer (2016),1,healthy,True,3.819314,2
+validation_00771,C048,Schirmer (2016),1,healthy,True,0.8378265,2
+validation_00772,C048,Schirmer (2016),1,healthy,True,1.6348411,2
+validation_00773,C048,Schirmer (2016),1,healthy,True,0.5352629,1
+validation_00774,C048,Schirmer (2016),1,healthy,True,1.7462963,2
+validation_00775,C048,Schirmer (2016),1,healthy,True,1.7081369,2
+validation_00776,C048,Schirmer (2016),1,healthy,True,2.2072048,2
+validation_00777,C048,Schirmer (2016),1,healthy,True,1.1986046,2
+validation_00778,C048,Schirmer (2016),1,healthy,True,1.9952909,2
+validation_00779,C048,Schirmer (2016),1,healthy,True,1.4234556,2
+validation_00780,C048,Schirmer (2016),1,healthy,True,2.0952487,2
+validation_00781,C048,Schirmer (2016),1,healthy,True,1.9271935,2
+validation_00782,C048,Schirmer (2016),1,healthy,True,1.4147468,2
+validation_00783,C048,Schirmer (2016),1,healthy,True,1.0362313,2
+validation_00784,C048,Schirmer (2016),1,healthy,True,2.1523156,2
+validation_00785,C048,Schirmer (2016),1,healthy,True,1.2683854,2
+validation_00786,C048,Schirmer (2016),1,healthy,True,2.7302852,2
+validation_00787,C048,Schirmer (2016),1,healthy,True,2.4197936,2
+validation_00788,C048,Schirmer (2016),1,healthy,True,0.1675024,1
+validation_00789,C048,Schirmer (2016),1,healthy,True,2.8909655,2
+validation_00790,C048,Schirmer (2016),1,healthy,True,2.0235953,2
+validation_00791,C048,Schirmer (2016),1,healthy,True,1.7789817,2
+validation_00792,C048,Schirmer (2016),1,healthy,True,1.8975887,2
+validation_00793,C048,Schirmer (2016),1,healthy,True,1.4400457,2
+validation_00794,C048,Schirmer (2016),1,healthy,True,0.87565756,2
+validation_00795,C048,Schirmer (2016),1,healthy,True,2.8342323,2
+validation_00796,C048,Schirmer (2016),1,healthy,True,0.49136102,1
+validation_00797,C048,Schirmer (2016),1,healthy,True,1.6898847,2
+validation_00798,C048,Schirmer (2016),1,healthy,True,1.4935888,2
+validation_00799,C048,Schirmer (2016),1,healthy,True,2.6453028,2
+validation_00800,C048,Schirmer (2016),1,healthy,True,1.6258849,2
+validation_00801,C048,Schirmer (2016),1,healthy,True,1.930186,2
+validation_00802,C048,Schirmer (2016),1,healthy,True,2.1261091,2
+validation_00803,C048,Schirmer (2016),1,healthy,True,1.4670788,2
+validation_00804,C048,Schirmer (2016),1,healthy,True,1.8297882,2
+validation_00805,C048,Schirmer (2016),1,healthy,True,0.5750161,2
+validation_00806,C048,Schirmer (2016),1,healthy,True,2.6147146,2
+validation_00807,C048,Schirmer (2016),1,healthy,True,1.1244113,2
+validation_00808,C048,Schirmer (2016),1,healthy,True,1.9895812,2
+validation_00809,C048,Schirmer (2016),1,healthy,True,1.9614166,2
+validation_00810,C048,Schirmer (2016),1,healthy,True,0.5968349,2
+validation_00811,C048,Schirmer (2016),1,healthy,True,2.429421,2
+validation_00812,C048,Schirmer (2016),1,healthy,True,0.5992525,2
+validation_00813,C048,Schirmer (2016),1,healthy,True,1.380974,2
+validation_00814,C048,Schirmer (2016),1,healthy,True,-1.0628179,1
+validation_00815,C048,Schirmer (2016),1,healthy,True,0.8435906,1
+validation_00816,C048,Schirmer (2016),1,healthy,True,1.6549631,2
+validation_00817,C048,Schirmer (2016),1,healthy,True,0.9414615,1
+validation_00818,C048,Schirmer (2016),1,healthy,True,1.3454355,2
+validation_00819,C048,Schirmer (2016),1,healthy,True,2.5103846,2
+validation_00820,C048,Schirmer (2016),1,healthy,True,2.4161215,2
+validation_00821,C048,Schirmer (2016),1,healthy,True,1.4290466,2
+validation_00822,C048,Schirmer (2016),1,healthy,True,1.9298337,2
+validation_00823,C048,Schirmer (2016),1,healthy,True,1.1859845,2
+validation_00824,C048,Schirmer (2016),1,healthy,True,0.8342012,2
+validation_00825,C048,Schirmer (2016),1,healthy,True,2.1107645,2
+validation_00826,C048,Schirmer (2016),1,healthy,True,0.1386824,2
+validation_00827,C048,Schirmer (2016),1,healthy,True,2.0499861,2
+validation_00828,C048,Schirmer (2016),1,healthy,True,1.5825711,2
+validation_00829,C048,Schirmer (2016),1,healthy,True,0.78213006,2
+validation_00830,C048,Schirmer (2016),1,healthy,True,1.8218223,2
+validation_00831,C048,Schirmer (2016),1,healthy,True,1.636372,2
+validation_00832,C048,Schirmer (2016),1,healthy,True,0.6008341,2
+validation_00833,C048,Schirmer (2016),1,healthy,True,1.0612204,2
+validation_00834,C048,Schirmer (2016),1,healthy,True,0.48010218,1
+validation_00835,C048,Schirmer (2016),1,healthy,True,2.7388191,2
+validation_00836,C048,Schirmer (2016),1,healthy,True,2.317819,2
+validation_00837,C048,Schirmer (2016),1,healthy,True,1.3200908,2
+validation_00838,C048,Schirmer (2016),1,healthy,True,2.2929754,2
+validation_00839,C048,Schirmer (2016),1,healthy,True,0.4773261,2
+validation_00840,C048,Schirmer (2016),1,healthy,True,1.1293705,2
+validation_00841,C048,Schirmer (2016),1,healthy,True,1.4030794,2
+validation_00842,C048,Schirmer (2016),1,healthy,True,2.1090262,2
+validation_00843,C048,Schirmer (2016),1,healthy,True,1.9522376,2
+validation_00844,C048,Schirmer (2016),1,healthy,True,2.21908,2
+validation_00845,C048,Schirmer (2016),1,healthy,True,1.3009453,2
+validation_00846,C048,Schirmer (2016),1,healthy,True,1.1366935,2
+validation_00847,C048,Schirmer (2016),1,healthy,True,1.7500623,2
+validation_00848,C048,Schirmer (2016),1,healthy,True,1.7740524,2
+validation_00849,C048,Schirmer (2016),1,healthy,True,0.18200529,2
+validation_00850,C048,Schirmer (2016),1,healthy,True,2.524878,2
+validation_00851,C048,Schirmer (2016),1,healthy,True,2.1959186,2
+validation_00852,C048,Schirmer (2016),1,healthy,True,1.28141,2
+validation_00853,C048,Schirmer (2016),1,healthy,True,1.1574562,1
+validation_00854,C048,Schirmer (2016),1,healthy,True,1.5397733,2
+validation_00855,C048,Schirmer (2016),1,healthy,True,1.1731195,2
+validation_00856,C048,Schirmer (2016),1,healthy,True,-1.8492781,1
+validation_00857,C048,Schirmer (2016),1,healthy,True,-0.050156355,1
+validation_00858,C048,Schirmer (2016),1,healthy,True,1.1875417,2
+validation_00859,C048,Schirmer (2016),1,healthy,True,2.5123048,2
+validation_00860,C048,Schirmer (2016),1,healthy,True,1.2894325,2
+validation_00861,C048,Schirmer (2016),1,healthy,True,1.580011,2
+validation_00862,C048,Schirmer (2016),1,healthy,True,1.6485952,2
+validation_00863,C048,Schirmer (2016),1,healthy,True,1.8181808,2
+validation_00864,C048,Schirmer (2016),1,healthy,True,0.8656301,2
+validation_00865,C048,Schirmer (2016),1,healthy,True,2.3620734,2
+validation_00866,C048,Schirmer (2016),1,healthy,True,0.96022433,2
+validation_00867,C048,Schirmer (2016),1,healthy,True,1.5946873,2
+validation_00868,C048,Schirmer (2016),1,healthy,True,0.7026397,2
+validation_00869,C048,Schirmer (2016),1,healthy,True,0.028119236,1
+validation_00870,C048,Schirmer (2016),1,healthy,True,-0.027327359,1
+validation_00871,C048,Schirmer (2016),1,healthy,True,1.973248,2
+validation_00872,C048,Schirmer (2016),1,healthy,True,1.9078491,2
+validation_00873,C048,Schirmer (2016),1,healthy,True,-0.020899475,2
+validation_00874,C048,Schirmer (2016),1,healthy,True,2.0733252,2
+validation_00875,C048,Schirmer (2016),1,healthy,True,1.2933693,1
+validation_00876,C048,Schirmer (2016),1,healthy,True,1.9993393,2
+validation_00877,C048,Schirmer (2016),1,healthy,True,1.0983768,2
+validation_00878,C048,Schirmer (2016),1,healthy,True,0.90501237,1
+validation_00879,C048,Schirmer (2016),1,healthy,True,1.5214809,2
+validation_00880,C048,Schirmer (2016),1,healthy,True,-0.46466476,1
+validation_00881,C048,Schirmer (2016),1,healthy,True,0.57091856,2
+validation_00882,C048,Schirmer (2016),1,healthy,True,-0.26633024,2
+validation_00883,C048,Schirmer (2016),1,healthy,True,3.2440495,2
+validation_00884,C048,Schirmer (2016),1,healthy,True,1.8325754,2
+validation_00885,C048,Schirmer (2016),1,healthy,True,1.6175457,2
+validation_00886,C048,Schirmer (2016),1,healthy,True,2.017398,2
+validation_00887,C048,Schirmer (2016),1,healthy,True,1.9609846,2
+validation_00888,C048,Schirmer (2016),1,healthy,True,1.8819457,2
+validation_00889,C048,Schirmer (2016),1,healthy,True,-0.001565367,2
+validation_00890,C048,Schirmer (2016),1,healthy,True,1.012504,2
+validation_00891,C048,Schirmer (2016),1,healthy,True,0.8913189,2
+validation_00892,C048,Schirmer (2016),1,healthy,True,2.3982406,2
+validation_00893,C048,Schirmer (2016),1,healthy,True,2.7776685,2
+validation_00894,C048,Schirmer (2016),1,healthy,True,1.8057821,2
+validation_00895,C048,Schirmer (2016),1,healthy,True,2.735796,2
+validation_00896,C048,Schirmer (2016),1,healthy,True,1.6305919,2
+validation_00897,C048,Schirmer (2016),1,healthy,True,1.3446679,2
+validation_00898,C048,Schirmer (2016),1,healthy,True,1.845743,2
+validation_00899,C048,Schirmer (2016),1,healthy,True,1.1479481,2
+validation_00900,C048,Schirmer (2016),1,healthy,True,1.5472969,2
+validation_00901,C048,Schirmer (2016),1,healthy,True,1.5233655,2
+validation_00902,C048,Schirmer (2016),1,healthy,True,1.270637,2
+validation_00903,C048,Schirmer (2016),1,healthy,True,0.765888,2
+validation_00904,C048,Schirmer (2016),1,healthy,True,1.6201421,2
+validation_00905,C048,Schirmer (2016),1,healthy,True,1.4532398,2
+validation_00906,C048,Schirmer (2016),1,healthy,True,1.982919,2
+validation_00907,C048,Schirmer (2016),1,healthy,True,-0.03616166,2
+validation_00908,C048,Schirmer (2016),1,healthy,True,2.372913,2
+validation_00909,C048,Schirmer (2016),1,healthy,True,1.4178518,2
+validation_00910,C048,Schirmer (2016),1,healthy,True,0.53939646,2
+validation_00911,C048,Schirmer (2016),1,healthy,True,1.4365079,2
+validation_00912,C048,Schirmer (2016),1,healthy,True,1.5497178,2
+validation_00913,C048,Schirmer (2016),1,healthy,True,1.9056648,2
+validation_00914,C048,Schirmer (2016),1,healthy,True,2.4345708,2
+validation_00915,C048,Schirmer (2016),1,healthy,True,0.7888045,2
+validation_00916,C048,Schirmer (2016),1,healthy,True,2.1392589,2
+validation_00917,C048,Schirmer (2016),1,healthy,True,1.1060009,2
+validation_00918,C048,Schirmer (2016),1,healthy,True,2.1533012,2
+validation_00919,C048,Schirmer (2016),1,healthy,True,1.6606102,2
+validation_00920,C048,Schirmer (2016),1,healthy,True,1.8221494,2
+validation_00921,C048,Schirmer (2016),1,healthy,True,2.209906,2
+validation_00922,C048,Schirmer (2016),1,healthy,True,1.6403499,2
+validation_00923,C048,Schirmer (2016),1,healthy,True,1.9578334,2
+validation_00924,C048,Schirmer (2016),1,healthy,True,2.2299795,2
+validation_00925,C048,Schirmer (2016),1,healthy,True,0.36027145,2
+validation_00926,C048,Schirmer (2016),1,healthy,True,1.3485596,2
+validation_00927,C048,Schirmer (2016),1,healthy,True,1.5945375,2
+validation_00928,C048,Schirmer (2016),1,healthy,True,1.8128172,2
+validation_00929,C048,Schirmer (2016),1,healthy,True,0.98220545,2
+validation_00930,C048,Schirmer (2016),1,healthy,True,1.157336,2
+validation_00931,C048,Schirmer (2016),1,healthy,True,2.7361274,2
+validation_00932,C048,Schirmer (2016),1,healthy,True,0.947267,2
+validation_00933,C048,Schirmer (2016),1,healthy,True,1.4081715,2
+validation_00934,C048,Schirmer (2016),1,healthy,True,0.47382748,2
+validation_00935,C048,Schirmer (2016),1,healthy,True,0.71358883,1
+validation_00936,C048,Schirmer (2016),1,healthy,True,1.4331225,2
+validation_00937,C048,Schirmer (2016),1,healthy,True,-0.27816868,1
+validation_00938,C048,Schirmer (2016),1,healthy,True,2.6330748,2
+validation_00939,C048,Schirmer (2016),1,healthy,True,2.874846,2
+validation_00940,C048,Schirmer (2016),1,healthy,True,1.2862415,2
+validation_00941,C048,Schirmer (2016),1,healthy,True,1.5420892,2
+validation_00942,C048,Schirmer (2016),1,healthy,True,2.420536,2
+validation_00943,C048,Schirmer (2016),1,healthy,True,1.912839,2
+validation_00944,C048,Schirmer (2016),1,healthy,True,1.5477539,2
+validation_00945,C048,Schirmer (2016),1,healthy,True,2.0176115,2
+validation_00946,C048,Schirmer (2016),1,healthy,True,1.7916256,2
+validation_00947,C048,Schirmer (2016),1,healthy,True,1.2016969,2
+validation_00948,C048,Schirmer (2016),1,healthy,True,1.6265234,2
+validation_00949,C048,Schirmer (2016),1,healthy,True,1.3823377,2
+validation_00950,C048,Schirmer (2016),1,healthy,True,1.2914827,2
+validation_00951,C048,Schirmer (2016),1,healthy,True,2.5741353,2
+validation_00952,C048,Schirmer (2016),1,healthy,True,2.7255912,2
+validation_00953,C048,Schirmer (2016),1,healthy,True,2.6954432,2
+validation_00954,C048,Schirmer (2016),1,healthy,True,2.332494,2
+validation_00955,C048,Schirmer (2016),1,healthy,True,1.4744164,2
+validation_00956,C048,Schirmer (2016),1,healthy,True,1.3765674,2
+validation_00957,C048,Schirmer (2016),1,healthy,True,1.6623973,2
+validation_00958,C048,Schirmer (2016),1,healthy,True,1.240729,2
+validation_00959,C048,Schirmer (2016),1,healthy,True,1.5681154,2
+validation_00960,C048,Schirmer (2016),1,healthy,True,2.027967,2
+validation_00961,C048,Schirmer (2016),1,healthy,True,1.1401701,2
+validation_00962,C048,Schirmer (2016),1,healthy,True,0.26906043,1
+validation_00963,C048,Schirmer (2016),1,healthy,True,2.600078,2
+validation_00964,C048,Schirmer (2016),1,healthy,True,1.1584927,2
+validation_00965,C048,Schirmer (2016),1,healthy,True,1.5319097,2
+validation_00966,C048,Schirmer (2016),1,healthy,True,3.6884289,2
+validation_00967,C048,Schirmer (2016),1,healthy,True,1.1331497,2
+validation_00968,C048,Schirmer (2016),1,healthy,True,0.3031941,1
+validation_00969,C048,Schirmer (2016),1,healthy,True,2.1356702,2
+validation_00970,C048,Schirmer (2016),1,healthy,True,1.5746564,2
+validation_00971,C048,Schirmer (2016),1,healthy,True,1.0478606,2
+validation_00972,C048,Schirmer (2016),1,healthy,True,1.6018219,1
+validation_00973,C048,Schirmer (2016),1,healthy,True,2.557766,2
+validation_00974,C048,Schirmer (2016),1,healthy,True,2.0473304,2
+validation_00975,C048,Schirmer (2016),1,healthy,True,2.7270555,2
+validation_00976,C048,Schirmer (2016),1,healthy,True,1.1662239,2
+validation_00977,C048,Schirmer (2016),1,healthy,True,1.5085897,2
+validation_00978,C048,Schirmer (2016),1,healthy,True,2.3506994,2
+validation_00979,C013,Franzosa (2018),0,CD,True,-2.3350153,1
+validation_00980,C013,Franzosa (2018),0,CD,True,-0.6572329,1
+validation_00981,C013,Franzosa (2018),0,CD,True,-5.4466343,1
+validation_00982,C013,Franzosa (2018),0,CD,True,-0.73569167,1
+validation_00983,C013,Franzosa (2018),0,CD,True,-1.3874055,1
+validation_00984,C013,Franzosa (2018),0,CD,True,-1.9572128,1
+validation_00985,C013,Franzosa (2018),0,CD,True,-1.7727231,1
+validation_00986,C013,Franzosa (2018),0,CD,True,-2.951281,1
+validation_00987,C013,Franzosa (2018),0,CD,True,-1.1970011,1
+validation_00988,C013,Franzosa (2018),0,CD,True,-0.9976853,1
+validation_00989,C013,Franzosa (2018),0,CD,True,0.48452568,1
+validation_00990,C013,Franzosa (2018),0,UC,True,-0.06762582,1
+validation_00991,C013,Franzosa (2018),0,UC,True,-0.23650467,1
+validation_00992,C013,Franzosa (2018),0,CD,True,-1.9780568,1
+validation_00993,C013,Franzosa (2018),0,CD,True,0.22014272,2
+validation_00994,C013,Franzosa (2018),1,healthy,True,-0.0140785575,2
+validation_00995,C013,Franzosa (2018),0,CD,True,-0.07731417,2
+validation_00996,C013,Franzosa (2018),0,CD,True,-0.31467617,1
+validation_00997,C013,Franzosa (2018),0,UC,True,-0.73710334,1
+validation_00998,C013,Franzosa (2018),0,UC,True,-0.5222338,1
+validation_00999,C013,Franzosa (2018),0,CD,True,-1.610226,1
+validation_01000,C013,Franzosa (2018),0,CD,True,-0.61225885,1
+validation_01001,C013,Franzosa (2018),1,healthy,True,0.9583198,2
+validation_01002,C013,Franzosa (2018),0,UC,True,-0.08946779,2
+validation_01003,C013,Franzosa (2018),1,healthy,True,-0.13448381,2
+validation_01004,C013,Franzosa (2018),1,healthy,True,-0.57855946,2
+validation_01005,C013,Franzosa (2018),1,healthy,True,-0.7099408,1
+validation_01006,C013,Franzosa (2018),1,healthy,True,-1.2244327,1
+validation_01007,C013,Franzosa (2018),1,healthy,True,1.1198971,2
+validation_01008,C013,Franzosa (2018),1,healthy,True,-1.5961808,1
+validation_01009,C013,Franzosa (2018),1,healthy,True,0.88917136,2
+validation_01010,C013,Franzosa (2018),1,healthy,True,1.4916347,2
+validation_01011,C013,Franzosa (2018),0,UC,True,-0.98353183,1
+validation_01012,C013,Franzosa (2018),1,healthy,True,0.39448154,2
+validation_01013,C013,Franzosa (2018),1,healthy,True,0.39295644,1
+validation_01014,C013,Franzosa (2018),1,healthy,True,0.41433382,1
+validation_01015,C013,Franzosa (2018),1,healthy,True,0.38705993,1
+validation_01016,C013,Franzosa (2018),1,healthy,True,1.5020028,2
+validation_01017,C013,Franzosa (2018),1,healthy,True,1.0082002,2
+validation_01018,C013,Franzosa (2018),1,healthy,True,-1.0129509,1
+validation_01019,C013,Franzosa (2018),1,healthy,True,1.6523007,2
+validation_01020,C013,Franzosa (2018),0,CD,True,-2.3226237,1
+validation_01021,C013,Franzosa (2018),0,CD,True,-3.1695652,1
+validation_01022,C013,Franzosa (2018),0,CD,True,-0.6175463,1
+validation_01023,C013,Franzosa (2018),0,CD,True,-1.7112406,1
+validation_01024,C013,Franzosa (2018),1,healthy,True,1.5041596,2
+validation_01025,C013,Franzosa (2018),0,CD,True,-0.816201,1
+validation_01026,C013,Franzosa (2018),0,CD,True,-1.5402372,1
+validation_01027,C013,Franzosa (2018),0,UC,True,0.35169128,1
+validation_01028,C013,Franzosa (2018),0,UC,True,-0.7283665,1
+validation_01029,C013,Franzosa (2018),0,UC,True,-2.920385,1
+validation_01030,C013,Franzosa (2018),0,UC,True,-1.5086039,1
+validation_01031,C013,Franzosa (2018),0,CD,True,-3.1062112,1
+validation_01032,C013,Franzosa (2018),1,healthy,True,-2.3098736,1
+validation_01033,C013,Franzosa (2018),0,CD,True,-2.068707,1
+validation_01034,C013,Franzosa (2018),0,UC,True,-3.293222,1
+validation_01035,C013,Franzosa (2018),1,healthy,True,0.6019832,2
+validation_01036,C013,Franzosa (2018),1,healthy,True,-0.4080823,1
+validation_01037,C013,Franzosa (2018),0,CD,True,-1.521157,1
+validation_01038,C013,Franzosa (2018),0,CD,True,-0.44535244,1
+validation_01039,C013,Franzosa (2018),0,CD,True,-3.4990296,1
+validation_01040,C013,Franzosa (2018),0,CD,True,-3.5149727,1
+validation_01041,C013,Franzosa (2018),0,CD,True,-2.2591147,1
+validation_01042,C013,Franzosa (2018),0,UC,True,1.3293412,1
+validation_01043,C013,Franzosa (2018),0,UC,True,-0.8628582,2
+validation_01044,C013,Franzosa (2018),0,UC,True,0.100581884,2
+validation_01045,C013,Franzosa (2018),0,CD,True,-0.76631355,1
+validation_01046,C013,Franzosa (2018),0,UC,True,-1.5993066,1
+validation_01047,C013,Franzosa (2018),0,CD,True,-1.7137316,1
+validation_01048,C013,Franzosa (2018),0,UC,True,-2.6037278,1
+validation_01049,C013,Franzosa (2018),0,CD,True,-0.941592,1
+validation_01050,C013,Franzosa (2018),0,CD,True,0.023032278,1
+validation_01051,C013,Franzosa (2018),0,CD,True,-1.2964195,1
+validation_01052,C013,Franzosa (2018),0,CD,True,-1.4510118,1
+validation_01053,C013,Franzosa (2018),0,CD,True,-1.7417294,1
+validation_01054,C013,Franzosa (2018),0,CD,True,-1.5861351,1
+validation_01055,C013,Franzosa (2018),0,UC,True,0.9320213,2
+validation_01056,C013,Franzosa (2018),0,UC,True,-2.1377287,1
+validation_01057,C013,Franzosa (2018),0,UC,True,0.63978934,2
+validation_01058,C013,Franzosa (2018),0,UC,True,-2.195979,1
+validation_01059,C013,Franzosa (2018),0,CD,True,-2.7529616,1
+validation_01060,C013,Franzosa (2018),0,CD,True,-4.1714087,1
+validation_01061,C013,Franzosa (2018),0,CD,True,-0.89634466,1
+validation_01062,C013,Franzosa (2018),0,CD,True,-1.7642587,1
+validation_01063,C013,Franzosa (2018),0,CD,True,-0.6269654,1
+validation_01064,C013,Franzosa (2018),0,CD,True,-0.9508679,1
+validation_01065,C013,Franzosa (2018),0,CD,True,-0.33636367,1
+validation_01066,C013,Franzosa (2018),0,CD,True,-0.90342677,2
+validation_01067,C013,Franzosa (2018),1,healthy,True,-0.7875811,1
+validation_01068,C013,Franzosa (2018),0,CD,True,-1.8676201,1
+validation_01069,C013,Franzosa (2018),0,CD,True,-0.27305448,1
+validation_01070,C013,Franzosa (2018),0,UC,True,-0.055474013,1
+validation_01071,C013,Franzosa (2018),0,CD,True,-2.0214152,1
+validation_01072,C013,Franzosa (2018),0,UC,True,-1.9757606,2
+validation_01073,C013,Franzosa (2018),0,CD,True,-1.2666084,1
+validation_01074,C013,Franzosa (2018),0,UC,True,-1.0757011,1
+validation_01075,C013,Franzosa (2018),0,CD,True,-1.1196074,1
+validation_01076,C013,Franzosa (2018),1,healthy,True,-2.2070608,1
+validation_01077,C013,Franzosa (2018),0,UC,True,0.83649194,2
+validation_01078,C013,Franzosa (2018),0,UC,True,-1.1545385,1
+validation_01079,C013,Franzosa (2018),0,UC,True,0.1705934,2
+validation_01080,C013,Franzosa (2018),0,UC,True,-1.9207252,1
+validation_01081,C013,Franzosa (2018),0,UC,True,-3.175725,1
+validation_01082,C013,Franzosa (2018),0,CD,True,-1.3155252,1
+validation_01083,C013,Franzosa (2018),0,CD,True,-0.9656514,1
+validation_01084,C013,Franzosa (2018),0,CD,True,-0.8336917,1
+validation_01085,C013,Franzosa (2018),1,healthy,True,2.3780365,2
+validation_01086,C013,Franzosa (2018),0,CD,True,-1.380576,1
+validation_01087,C013,Franzosa (2018),1,healthy,True,0.84942186,2
+validation_01088,C013,Franzosa (2018),1,healthy,True,2.1000137,2
+validation_01089,C013,Franzosa (2018),1,healthy,True,-0.36355245,1
+validation_01090,C013,Franzosa (2018),1,healthy,True,0.4079897,2
+validation_01091,C013,Franzosa (2018),0,UC,True,0.9342363,2
+validation_01092,C013,Franzosa (2018),0,CD,True,-2.170516,1
+validation_01093,C013,Franzosa (2018),1,healthy,True,-0.49155754,1
+validation_01094,C013,Franzosa (2018),0,UC,True,-0.07072729,2
+validation_01095,C013,Franzosa (2018),1,healthy,True,0.16237101,2
+validation_01096,C013,Franzosa (2018),1,healthy,True,1.4632223,2
+validation_01097,C013,Franzosa (2018),0,CD,True,-1.2354931,1
+validation_01098,C013,Franzosa (2018),0,UC,True,-0.07754475,1
+validation_01099,C013,Franzosa (2018),0,CD,True,-0.39500535,1
+validation_01100,C013,Franzosa (2018),0,CD,True,-0.5477018,1
+validation_01101,C013,Franzosa (2018),0,UC,True,-1.9845062,1
+validation_01102,C013,Franzosa (2018),0,UC,True,-2.301567,1
+validation_01103,C013,Franzosa (2018),0,CD,True,-2.161879,1
+validation_01104,C013,Franzosa (2018),0,CD,True,-1.726117,1
+validation_01105,C013,Franzosa (2018),0,UC,True,-2.1777482,1
+validation_01106,C013,Franzosa (2018),0,UC,True,-2.1292443,1
+validation_01107,C013,Franzosa (2018),0,CD,True,-2.2379642,1
+validation_01108,C013,Franzosa (2018),0,CD,True,-2.3759823,1
+validation_01109,C013,Franzosa (2018),0,UC,True,-0.61043155,1
+validation_01110,C013,Franzosa (2018),0,UC,True,-2.5373173,1
+validation_01111,C013,Franzosa (2018),0,CD,True,-2.11369,1
+validation_01112,C013,Franzosa (2018),0,UC,True,-1.3368316,1
+validation_01113,C013,Franzosa (2018),0,CD,True,-0.23169017,2
+validation_01114,C013,Franzosa (2018),0,UC,True,-0.06451309,1
+validation_01115,C013,Franzosa (2018),0,CD,True,0.008194178,1
+validation_01116,C013,Franzosa (2018),0,UC,True,-0.5243618,2
+validation_01117,C013,Franzosa (2018),0,UC,True,-1.5245818,1
+validation_01118,C013,Franzosa (2018),0,UC,True,-0.08993021,2
+validation_01119,C013,Franzosa (2018),0,UC,True,-1.260872,2
+validation_01120,C013,Franzosa (2018),0,UC,True,-1.7340034,1
+validation_01121,C013,Franzosa (2018),0,UC,True,0.56119084,2
+validation_01122,C013,Franzosa (2018),0,UC,True,0.59697187,1
+validation_01123,C013,Franzosa (2018),0,UC,True,-2.2510548,1
+validation_01124,C013,Franzosa (2018),0,UC,True,0.92839146,2
+validation_01125,C013,Franzosa (2018),0,UC,True,-4.009074,1
+validation_01126,C013,Franzosa (2018),0,UC,True,0.7434499,2
+validation_01127,C013,Franzosa (2018),1,healthy,True,0.5834959,2
+validation_01128,C013,Franzosa (2018),1,healthy,True,0.025616884,1
+validation_01129,C013,Franzosa (2018),0,CD,True,-0.1795721,1
+validation_01130,C013,Franzosa (2018),0,UC,True,-0.1259802,1
+validation_01131,C013,Franzosa (2018),0,UC,True,-0.53574514,2
+validation_01132,C013,Franzosa (2018),0,UC,True,1.0524309,2
+validation_01133,C013,Franzosa (2018),0,CD,True,-0.42095214,1
+validation_01134,C013,Franzosa (2018),0,UC,True,0.6661743,2
+validation_01135,C013,Franzosa (2018),0,UC,True,-0.7859632,1
+validation_01136,C013,Franzosa (2018),0,CD,True,-1.4679595,1
+validation_01137,C013,Franzosa (2018),0,UC,True,1.5717684,2
+validation_01138,C013,Franzosa (2018),0,UC,True,0.0849427,1
+validation_01139,C013,Franzosa (2018),0,UC,True,0.3720442,1
+validation_01140,C013,Franzosa (2018),0,UC,True,-0.6366875,1
+validation_01141,C013,Franzosa (2018),0,UC,True,-4.81352,1
+validation_01142,C013,Franzosa (2018),0,UC,True,-0.33261836,2
+validation_01143,C013,Franzosa (2018),0,UC,True,-0.21541178,1
+validation_01144,C013,Franzosa (2018),0,UC,True,-2.862741,1
+validation_01145,C013,Franzosa (2018),0,UC,True,-0.7335124,1
+validation_01146,C013,Franzosa (2018),0,UC,True,-2.2662783,1
+validation_01147,C013,Franzosa (2018),0,UC,True,-0.40339732,1
+validation_01148,C013,Franzosa (2018),0,UC,True,0.2411564,1
+validation_01149,C013,Franzosa (2018),0,CD,True,-1.0833774,1
+validation_01150,C013,Franzosa (2018),0,CD,True,-1.2924355,1
+validation_01151,C013,Franzosa (2018),0,CD,True,-0.13112408,1
+validation_01152,C013,Franzosa (2018),0,CD,True,0.89048445,1
+validation_01153,C013,Franzosa (2018),0,UC,True,1.7211198,2
+validation_01154,C013,Franzosa (2018),0,UC,True,-3.2130709,1
+validation_01155,C013,Franzosa (2018),0,CD,True,-2.211495,1
+validation_01156,C013,Franzosa (2018),0,CD,True,-0.22479486,1
+validation_01157,C013,Franzosa (2018),0,UC,True,-0.12538344,2
+validation_01158,C013,Franzosa (2018),0,CD,True,-0.68787384,1
+validation_01159,C013,Franzosa (2018),0,CD,True,-0.6462923,2
+validation_01160,C013,Franzosa (2018),0,UC,True,-0.53196824,1
+validation_01161,C013,Franzosa (2018),0,CD,True,-1.1136291,1
+validation_01162,C013,Franzosa (2018),0,UC,True,-0.5273881,1
+validation_01163,C013,Franzosa (2018),0,CD,True,-1.562945,1
+validation_01164,C013,Franzosa (2018),0,CD,True,-1.5672832,1
+validation_01165,C013,Franzosa (2018),0,UC,True,-0.65202796,1
+validation_01166,C013,Franzosa (2018),0,CD,True,0.27767918,1
+validation_01167,C013,Franzosa (2018),0,CD,True,0.7409331,1
+validation_01168,C013,Franzosa (2018),0,CD,True,0.5960391,1
+validation_01169,C013,Franzosa (2018),0,CD,True,-0.26627886,1
+validation_01170,C013,Franzosa (2018),1,healthy,True,2.370397,2
+validation_01171,C013,Franzosa (2018),1,healthy,True,0.8915547,1
+validation_01172,C013,Franzosa (2018),1,healthy,True,-2.26335,1
+validation_01173,C013,Franzosa (2018),1,healthy,True,1.0736014,2
+validation_01174,C013,Franzosa (2018),1,healthy,True,0.78072613,2
+validation_01175,C013,Franzosa (2018),1,healthy,True,2.0771158,2
+validation_01176,C013,Franzosa (2018),1,healthy,True,1.8359251,2
+validation_01177,C013,Franzosa (2018),1,healthy,True,0.9903306,2
+validation_01178,C013,Franzosa (2018),1,healthy,True,1.6704332,2
+validation_01179,C013,Franzosa (2018),1,healthy,True,0.3310696,2
+validation_01180,C013,Franzosa (2018),1,healthy,True,1.0951767,1
+validation_01181,C013,Franzosa (2018),1,healthy,True,0.9699775,2
+validation_01182,C013,Franzosa (2018),1,healthy,True,-0.6393026,2
+validation_01183,C013,Franzosa (2018),1,healthy,True,0.560532,1
+validation_01184,C013,Franzosa (2018),1,healthy,True,0.7533706,2
+validation_01185,C013,Franzosa (2018),1,healthy,True,1.3174875,2
+validation_01186,C013,Franzosa (2018),1,healthy,True,0.984096,2
+validation_01187,C013,Franzosa (2018),1,healthy,True,1.6774241,2
+validation_01188,C013,Franzosa (2018),1,healthy,True,-0.11905059,1
+validation_01189,C013,Franzosa (2018),1,healthy,True,0.41557404,1
+validation_01190,C013,Franzosa (2018),1,healthy,True,1.2340226,2
+validation_01191,C013,Franzosa (2018),1,healthy,True,0.82728463,2
+validation_01192,C064,Yang (2020),0,CRC,True,-0.13824546,2
+validation_01193,C064,Yang (2020),0,CRC,True,-2.4110475,1
+validation_01194,C064,Yang (2020),0,CRC,True,-0.4618368,2
+validation_01195,C064,Yang (2020),0,CRC,True,0.43295288,2
+validation_01196,C064,Yang (2020),0,CRC,True,-2.065508,1
+validation_01197,C064,Yang (2020),0,CRC,True,-1.5010489,1
+validation_01198,C064,Yang (2020),0,CRC,True,-1.0527724,2
+validation_01199,C064,Yang (2020),0,CRC,True,-4.194254,1
+validation_01200,C064,Yang (2020),0,CRC,True,0.80355173,2
+validation_01201,C064,Yang (2020),0,CRC,True,0.06501499,2
+validation_01202,C064,Yang (2020),0,CRC,True,0.41855222,2
+validation_01203,C064,Yang (2020),0,CRC,True,0.1995607,1
+validation_01204,C064,Yang (2020),0,CRC,True,-1.2643585,2
+validation_01205,C064,Yang (2020),0,CRC,True,0.8081688,2
+validation_01206,C064,Yang (2020),0,CRC,True,-2.2797632,1
+validation_01207,C064,Yang (2020),0,CRC,True,-0.47716534,1
+validation_01208,C064,Yang (2020),0,CRC,True,-1.3220655,1
+validation_01209,C064,Yang (2020),0,CRC,True,0.13691239,2
+validation_01210,C064,Yang (2020),0,CRC,True,-1.0270144,2
+validation_01211,C064,Yang (2020),0,CRC,True,-1.0709652,1
+validation_01212,C064,Yang (2020),0,CRC,True,-1.2755647,2
+validation_01213,C064,Yang (2020),0,CRC,True,0.5107904,2
+validation_01214,C064,Yang (2020),0,CRC,True,-0.9274498,1
+validation_01215,C064,Yang (2020),0,CRC,True,-1.4818239,1
+validation_01216,C064,Yang (2020),0,CRC,True,-0.82257783,1
+validation_01217,C064,Yang (2020),0,CRC,True,-1.2387224,1
+validation_01218,C064,Yang (2020),0,CRC,True,-0.85763454,1
+validation_01219,C064,Yang (2020),0,CRC,True,-0.8379611,1
+validation_01220,C064,Yang (2020),0,CRC,True,-1.987945,1
+validation_01221,C064,Yang (2020),0,CRC,True,0.6199526,2
+validation_01222,C064,Yang (2020),0,CRC,True,0.29003978,2
+validation_01223,C064,Yang (2020),0,CRC,True,-3.5893216,1
+validation_01224,C064,Yang (2020),0,CRC,True,-1.9236559,1
+validation_01225,C064,Yang (2020),0,CRC,True,-1.1208593,1
+validation_01226,C064,Yang (2020),0,CRC,True,-0.9373795,1
+validation_01227,C064,Yang (2020),0,CRC,True,-0.6396198,1
+validation_01228,C064,Yang (2020),0,CRC,True,-2.313591,1
+validation_01229,C064,Yang (2020),1,healthy,True,-0.5479289,1
+validation_01230,C064,Yang (2020),1,healthy,True,0.8891254,2
+validation_01231,C064,Yang (2020),1,healthy,True,0.4817849,2
+validation_01232,C064,Yang (2020),1,healthy,True,0.67023367,2
+validation_01233,C064,Yang (2020),1,healthy,True,-1.1155677,1
+validation_01234,C064,Yang (2020),1,healthy,True,0.92412734,2
+validation_01235,C064,Yang (2020),1,healthy,True,0.12067157,2
+validation_01236,C064,Yang (2020),1,healthy,True,-0.04938054,1
+validation_01237,C064,Yang (2020),1,healthy,True,0.4027155,2
+validation_01238,C064,Yang (2020),1,healthy,True,0.4888398,2
+validation_01239,C064,Yang (2020),0,CRC,True,-2.4592328,1
+validation_01240,C064,Yang (2020),0,CRC,True,-1.3459297,1
+validation_01241,C064,Yang (2020),0,CRC,True,-1.1234967,2
+validation_01242,C064,Yang (2020),0,CRC,True,-1.9459509,1
+validation_01243,C064,Yang (2020),0,CRC,True,-1.789805,1
+validation_01244,C064,Yang (2020),0,CRC,True,-1.8139714,2
+validation_01245,C064,Yang (2020),0,CRC,True,-0.40827823,2
+validation_01246,C064,Yang (2020),0,CRC,True,-2.536551,1
+validation_01247,C064,Yang (2020),0,CRC,True,-0.86978567,1
+validation_01248,C064,Yang (2020),1,healthy,True,0.118514895,2
+validation_01249,C064,Yang (2020),0,CRC,True,-0.6918094,1
+validation_01250,C064,Yang (2020),1,healthy,True,-0.94750655,1
+validation_01251,C064,Yang (2020),1,healthy,True,1.500034,2
+validation_01252,C064,Yang (2020),1,healthy,True,-0.40617776,2
+validation_01253,C064,Yang (2020),1,healthy,True,-0.45723343,1
+validation_01254,C064,Yang (2020),1,healthy,True,-0.8458108,1
+validation_01255,C064,Yang (2020),1,healthy,True,-1.4235331,2
+validation_01256,C064,Yang (2020),1,healthy,True,0.67195046,2
+validation_01257,C064,Yang (2020),1,healthy,True,-0.46264935,2
+validation_01258,C064,Yang (2020),0,CRC,True,-1.8107997,2
+validation_01259,C064,Yang (2020),0,CRC,True,-1.6298875,1
+validation_01260,C064,Yang (2020),0,CRC,True,-3.045257,1
+validation_01261,C064,Yang (2020),0,CRC,True,-0.7670469,1
+validation_01262,C064,Yang (2020),1,healthy,True,0.112795234,1
+validation_01263,C064,Yang (2020),1,healthy,True,0.25126034,2
+validation_01264,C064,Yang (2020),1,healthy,True,-0.60827756,1
+validation_01265,C064,Yang (2020),1,healthy,True,-0.27531272,2
+validation_01266,C064,Yang (2020),1,healthy,True,0.4059709,2
+validation_01267,C064,Yang (2020),1,healthy,True,-0.48187584,2
+validation_01268,C064,Yang (2020),1,healthy,True,-1.2056786,1
+validation_01269,C064,Yang (2020),1,healthy,True,-0.7104168,1
+validation_01270,C064,Yang (2020),1,healthy,True,0.9205404,2
+validation_01271,C064,Yang (2020),1,healthy,True,0.28871214,2
+validation_01272,C064,Yang (2020),1,healthy,True,-2.3551502,1
+validation_01273,C064,Yang (2020),1,healthy,True,-0.025781065,2
+validation_01274,C064,Yang (2020),1,healthy,True,-1.1001638,1
+validation_01275,C064,Yang (2020),1,healthy,True,0.020093113,2
+validation_01276,C064,Yang (2020),1,healthy,True,0.041400135,2
+validation_01277,C064,Yang (2020),0,CRC,True,0.58062416,2
+validation_01278,C064,Yang (2020),1,healthy,True,1.3335397,2
+validation_01279,C064,Yang (2020),1,healthy,True,0.07622707,2
+validation_01280,C064,Yang (2020),0,CRC,True,-1.7891456,1
+validation_01281,C064,Yang (2020),0,CRC,True,-2.6216607,2
+validation_01282,C064,Yang (2020),0,CRC,True,-1.0700611,1
+validation_01283,C064,Yang (2020),0,CRC,True,-3.8345814,1
+validation_01284,C064,Yang (2020),0,CRC,True,0.10018504,2
+validation_01285,C064,Yang (2020),0,CRC,True,-0.2168262,2
+validation_01286,C064,Yang (2020),0,CRC,True,-3.8340235,1
+validation_01287,C064,Yang (2020),0,CRC,True,-2.824494,1
+validation_01288,C064,Yang (2020),0,CRC,True,-2.5270853,1
+validation_01289,C064,Yang (2020),0,CRC,True,-2.807054,1
+validation_01290,C064,Yang (2020),0,CRC,True,-2.371069,1
+validation_01291,C064,Yang (2020),0,CRC,True,-4.627828,1
+validation_01292,C064,Yang (2020),0,CRC,True,-3.422237,2
+validation_01293,C064,Yang (2020),0,CRC,True,-3.0089335,1
+validation_01294,C064,Yang (2020),0,CRC,True,-2.5092607,1
+validation_01295,C064,Yang (2020),0,CRC,True,-1.6943287,1
+validation_01296,C064,Yang (2020),0,CRC,True,-0.7093357,1
+validation_01297,C064,Yang (2020),0,CRC,True,-2.1343274,1
+validation_01298,C064,Yang (2020),0,CRC,True,-1.5017422,1
+validation_01299,C064,Yang (2020),0,CRC,True,0.02327621,2
+validation_01300,C064,Yang (2020),0,CRC,True,-0.9655936,1
+validation_01301,C064,Yang (2020),0,CRC,True,-3.546825,1
+validation_01302,C064,Yang (2020),0,CRC,True,-0.56544673,2
+validation_01303,C064,Yang (2020),0,CRC,True,-2.8879251,1
+validation_01304,C064,Yang (2020),0,CRC,True,0.9921168,2
+validation_01305,C064,Yang (2020),0,CRC,True,-1.7418672,1
+validation_01306,C064,Yang (2020),1,healthy,True,-0.3063686,1
+validation_01307,C064,Yang (2020),1,healthy,True,0.100924104,2
+validation_01308,C064,Yang (2020),0,CRC,True,-2.1899753,2
+validation_01309,C064,Yang (2020),0,CRC,True,-1.1472265,1
+validation_01310,C064,Yang (2020),0,CRC,True,-1.3246754,1
+validation_01311,C064,Yang (2020),0,CRC,True,-2.5916877,1
+validation_01312,C064,Yang (2020),0,CRC,True,-3.549571,1
+validation_01313,C064,Yang (2020),0,CRC,True,-1.4800752,2
+validation_01314,C064,Yang (2020),0,CRC,True,0.15474045,2
+validation_01315,C064,Yang (2020),0,CRC,True,-3.5898347,1
+validation_01316,C064,Yang (2020),0,CRC,True,-2.0863738,2
+validation_01317,C064,Yang (2020),0,CRC,True,-1.5962242,2
+validation_01318,C064,Yang (2020),0,CRC,True,-1.5470289,1
+validation_01319,C064,Yang (2020),0,CRC,True,-0.91276765,2
+validation_01320,C064,Yang (2020),0,CRC,True,-2.180592,1
+validation_01321,C064,Yang (2020),0,CRC,True,-2.8543062,1
+validation_01322,C064,Yang (2020),1,healthy,True,0.19580904,2
+validation_01323,C064,Yang (2020),1,healthy,True,0.3609642,2
+validation_01324,C064,Yang (2020),1,healthy,True,-2.0254402,1
+validation_01325,C064,Yang (2020),1,healthy,True,-0.37180948,1
+validation_01326,C064,Yang (2020),1,healthy,True,-0.15478343,2
+validation_01327,C064,Yang (2020),1,healthy,True,0.2878363,2
+validation_01328,C064,Yang (2020),1,healthy,True,0.62290716,2
+validation_01329,C064,Yang (2020),1,healthy,True,-1.4070752,1
+validation_01330,C064,Yang (2020),1,healthy,True,0.59454393,2
+validation_01331,C064,Yang (2020),1,healthy,True,0.6647041,2
+validation_01332,C064,Yang (2020),1,healthy,True,0.3400603,2
+validation_01333,C064,Yang (2020),1,healthy,True,-0.8535204,1
+validation_01334,C064,Yang (2020),1,healthy,True,-1.0991615,2
+validation_01335,C064,Yang (2020),1,healthy,True,0.0766781,1
+validation_01336,C064,Yang (2020),1,healthy,True,-0.79247415,2
+validation_01337,C064,Yang (2020),1,healthy,True,-0.13777405,2
+validation_01338,C064,Yang (2020),1,healthy,True,0.19874144,2
+validation_01339,C064,Yang (2020),1,healthy,True,-0.69209945,2
+validation_01340,C064,Yang (2020),1,healthy,True,-0.33419693,1
+validation_01341,C064,Yang (2020),1,healthy,True,-1.4683232,1
+validation_01342,C064,Yang (2020),1,healthy,True,-0.1258874,2
+validation_01343,C064,Yang (2020),1,healthy,True,-0.45347697,2
+validation_01344,C064,Yang (2020),1,healthy,True,-0.4898042,2
+validation_01345,C064,Yang (2020),1,healthy,True,-1.1580144,1
+validation_01346,C064,Yang (2020),1,healthy,True,-0.72474635,1
+validation_01347,C064,Yang (2020),1,healthy,True,-1.57762,1
+validation_01348,C064,Yang (2020),1,healthy,True,0.40447676,2
+validation_01349,C064,Yang (2020),1,healthy,True,-0.64975846,2
+validation_01350,C064,Yang (2020),1,healthy,True,-0.28951454,1
+validation_01351,C064,Yang (2020),1,healthy,True,-4.1723437,1
+validation_01352,C064,Yang (2020),1,healthy,True,-1.1052537,1
+validation_01353,C064,Yang (2020),1,healthy,True,0.41813287,2
+validation_01354,C064,Yang (2020),1,healthy,True,0.069081664,2
+validation_01355,C064,Yang (2020),1,healthy,True,0.3964783,2
+validation_01356,C064,Yang (2020),1,healthy,True,0.4226961,2
+validation_01357,C064,Yang (2020),1,healthy,True,-0.45522058,2
+validation_01358,C064,Yang (2020),1,healthy,True,-0.5722464,1
+validation_01359,C064,Yang (2020),1,healthy,True,-1.0600979,1
+validation_01360,C064,Yang (2020),1,healthy,True,0.40811017,2
+validation_01361,C064,Yang (2020),1,healthy,True,0.71072745,2
+validation_01362,C064,Yang (2020),1,healthy,True,-1.5100373,1
+validation_01363,C064,Yang (2020),1,healthy,True,-0.48706186,1
+validation_01364,C064,Yang (2020),1,healthy,True,0.1819012,2
+validation_01365,C064,Yang (2020),1,healthy,True,0.5353153,2
+validation_01366,C064,Yang (2020),1,healthy,True,0.32848656,2
+validation_01367,C064,Yang (2020),1,healthy,True,-0.7975615,1
+validation_01368,C064,Yang (2020),1,healthy,True,-0.54077935,1
+validation_01369,C064,Yang (2020),1,healthy,True,0.7446445,2
+validation_01370,C064,Yang (2020),1,healthy,True,0.63663304,2
+validation_01371,C064,Yang (2020),1,healthy,True,0.3634079,2
+validation_01372,C048,Schirmer (2016),1,healthy,True,0.4469741,2
+validation_01373,C048,Schirmer (2016),1,healthy,True,0.71798164,2
+validation_01374,C048,Schirmer (2016),1,healthy,True,1.6497785,2
+validation_01375,C048,Schirmer (2016),1,healthy,True,2.034021,2
+validation_01376,C048,Schirmer (2016),1,healthy,True,0.65753096,2
+validation_01377,C048,Schirmer (2016),1,healthy,True,0.9024059,1
+validation_01378,C048,Schirmer (2016),1,healthy,True,1.538992,2
+validation_01379,C048,Schirmer (2016),1,healthy,True,1.393236,2
+validation_01380,C048,Schirmer (2016),1,healthy,True,2.054387,2
+validation_01381,C048,Schirmer (2016),1,healthy,True,1.0765357,2
+validation_01382,C048,Schirmer (2016),1,healthy,True,1.2437384,2
+validation_01383,C048,Schirmer (2016),1,healthy,True,1.006793,2
+validation_01384,C048,Schirmer (2016),1,healthy,True,1.5222191,2
+validation_01385,C048,Schirmer (2016),1,healthy,True,0.1229344,1
+validation_01386,C048,Schirmer (2016),1,healthy,True,0.77782726,1
+validation_01387,C048,Schirmer (2016),1,healthy,True,1.6577028,2
+validation_01388,C048,Schirmer (2016),1,healthy,True,0.7033702,2
+validation_01389,C048,Schirmer (2016),1,healthy,True,1.3048552,2
+validation_01390,C048,Schirmer (2016),1,healthy,True,2.0798755,2
+validation_01391,C048,Schirmer (2016),1,healthy,True,0.8221153,1
+validation_01392,C048,Schirmer (2016),1,healthy,True,1.312011,2
+validation_01393,C048,Schirmer (2016),1,healthy,True,0.024750352,2
+validation_01394,C048,Schirmer (2016),1,healthy,True,1.746756,2
+validation_01395,C048,Schirmer (2016),1,healthy,True,-0.057591498,1
+validation_01396,C048,Schirmer (2016),1,healthy,True,1.4876302,2
+validation_01397,C048,Schirmer (2016),1,healthy,True,1.1533517,2
+validation_01398,C048,Schirmer (2016),1,healthy,True,1.1730902,2
+validation_01399,C048,Schirmer (2016),1,healthy,True,0.76199424,2
+validation_01400,C048,Schirmer (2016),1,healthy,True,0.41359586,1
+validation_01401,C048,Schirmer (2016),1,healthy,True,0.94057494,2
+validation_01402,C048,Schirmer (2016),1,healthy,True,1.1016409,2
+validation_01403,C048,Schirmer (2016),1,healthy,True,1.97811,2
+validation_01404,C048,Schirmer (2016),1,healthy,True,0.03588265,2
+validation_01405,C048,Schirmer (2016),1,healthy,True,2.9220123,2
+validation_01406,C048,Schirmer (2016),1,healthy,True,1.586667,2
+validation_01407,C048,Schirmer (2016),1,healthy,True,1.6597905,2
+validation_01408,C048,Schirmer (2016),1,healthy,True,-0.92775404,1
+validation_01409,C048,Schirmer (2016),1,healthy,True,0.7817932,2
+validation_01410,C048,Schirmer (2016),1,healthy,True,2.375288,2
+validation_01411,C048,Schirmer (2016),1,healthy,True,0.9170871,2
+validation_01412,C048,Schirmer (2016),1,healthy,True,1.495958,2
+validation_01413,C048,Schirmer (2016),1,healthy,True,1.2599959,2
+validation_01414,C048,Schirmer (2016),1,healthy,True,1.7926995,2
+validation_01415,C048,Schirmer (2016),1,healthy,True,1.439421,2
+validation_01416,C048,Schirmer (2016),1,healthy,True,1.9867928,1
+validation_01417,C048,Schirmer (2016),1,healthy,True,1.3821489,2
+validation_01418,C048,Schirmer (2016),1,healthy,True,2.283938,2
+validation_01419,C048,Schirmer (2016),1,healthy,True,1.2312058,2
+validation_01420,C048,Schirmer (2016),1,healthy,True,1.3869034,2
+validation_01421,C048,Schirmer (2016),1,healthy,True,1.0552365,2
+validation_01422,C048,Schirmer (2016),1,healthy,True,1.358882,2
+validation_01423,C048,Schirmer (2016),1,healthy,True,0.5831351,1
+validation_01424,C048,Schirmer (2016),1,healthy,True,1.7958624,2
+validation_01425,C048,Schirmer (2016),1,healthy,True,1.2004955,2
+validation_01426,C048,Schirmer (2016),1,healthy,True,0.123600304,1
+validation_01427,C048,Schirmer (2016),1,healthy,True,1.3250027,2
+validation_01428,C048,Schirmer (2016),1,healthy,True,1.6028553,2
+validation_01429,C048,Schirmer (2016),1,healthy,True,1.5072407,2
+validation_01430,C048,Schirmer (2016),1,healthy,True,1.6342692,2
+validation_01431,C048,Schirmer (2016),1,healthy,True,1.3939806,2
+validation_01432,C048,Schirmer (2016),1,healthy,True,1.8051355,2
+validation_01433,C048,Schirmer (2016),1,healthy,True,1.2492042,2
+validation_01434,C048,Schirmer (2016),1,healthy,True,1.5211428,2
+validation_01435,C048,Schirmer (2016),1,healthy,True,-1.9055151,1
+validation_01436,C048,Schirmer (2016),1,healthy,True,1.1007566,2
+validation_01437,C048,Schirmer (2016),1,healthy,True,1.4163877,2
+validation_01438,C048,Schirmer (2016),1,healthy,True,1.2674956,2
+validation_01439,C048,Schirmer (2016),1,healthy,True,1.9549533,2
+validation_01440,C048,Schirmer (2016),1,healthy,True,1.0260534,2
+validation_01441,C048,Schirmer (2016),1,healthy,True,1.528449,1
+validation_01442,C048,Schirmer (2016),1,healthy,True,0.10780245,1
+validation_01443,C048,Schirmer (2016),1,healthy,True,0.39583564,2
+validation_01444,C048,Schirmer (2016),1,healthy,True,1.1019783,2
+validation_01445,C048,Schirmer (2016),1,healthy,True,2.047281,2
+validation_01446,C048,Schirmer (2016),1,healthy,True,-1.1738868,1
+validation_01447,C048,Schirmer (2016),1,healthy,True,0.96566904,2
+validation_01448,C048,Schirmer (2016),1,healthy,True,1.6761545,2
+validation_01449,C048,Schirmer (2016),1,healthy,True,1.9763716,2
+validation_01450,C048,Schirmer (2016),1,healthy,True,0.487078,2
+validation_01451,C048,Schirmer (2016),1,healthy,True,1.4996891,1
+validation_01452,C048,Schirmer (2016),1,healthy,True,1.6352093,2
+validation_01453,C048,Schirmer (2016),1,healthy,True,0.8047749,2

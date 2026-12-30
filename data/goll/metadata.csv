@@ -1,0 +1,84 @@
+sample_id,subject_id,group,visit_code,time_day,time_month,sample_role,response,primary_longitudinal,valid_profile,H,mode,figure5
+Goll_000,Goll_p001,Healthy,,,,healthy_donor,,False,True,0.39513785,2,True
+Goll_001,Goll_p002,Healthy,,,,healthy_donor,,False,True,0.8104584,2,True
+Goll_002,Goll_p003,Healthy,,,,healthy_donor,,False,True,1.2617853,2,True
+Goll_003,Goll_p004,Healthy,,,,healthy_donor,,False,True,0.8224236,2,True
+Goll_004,Goll_p005,Healthy,,,,healthy_donor,,False,True,0.8167275,2,True
+Goll_005,Goll_p006,Healthy,,,,healthy_donor,,False,True,1.5919961,2,True
+Goll_006,Goll_p007,Healthy,,,,healthy_donor,,False,True,2.0718923,2,True
+Goll_007,Goll_p008,Healthy,,,,healthy_donor,,False,True,0.6695565,2,True
+Goll_008,Goll_p009,Healthy,,,,healthy_donor,,False,True,0.07412058,2,True
+Goll_009,Goll_p010,Healthy,,,,healthy_donor,,False,True,0.71313745,2,True
+Goll_010,Goll_p011,Healthy,,,,healthy_donor,,False,True,0.6707231,2,True
+Goll_011,Goll_p012,Healthy,,,,healthy_donor,,False,True,0.51354396,2,True
+Goll_012,Goll_p013,Healthy,,,,healthy_donor,,False,True,1.1342535,2,True
+Goll_013,Goll_p014,Healthy,,,,healthy_donor,,False,True,1.0424597,2,True
+Goll_014,Goll_p015,Healthy,,,,healthy_donor,,False,True,0.61406446,2,True
+Goll_015,Goll_p016,Healthy,,,,healthy_donor,,False,True,0.19202518,2,True
+Goll_016,Goll_p017,Healthy,,,,healthy_donor,,False,True,0.94973886,2,True
+Goll_017,Goll_p018,effect,0.0,,0.0,participant,responder,True,True,-0.32129508,1,True
+Goll_018,Goll_p018,effect,6.0,,6.0,participant,responder,True,True,0.7939768,2,True
+Goll_019,Goll_p018,effect,12.0,,12.0,participant,responder,True,True,1.4371251,2,True
+Goll_020,Goll_p019,effect,0.0,,0.0,participant,responder,True,True,0.32553414,1,True
+Goll_021,Goll_p019,effect,6.0,,6.0,participant,responder,True,True,0.7584248,2,True
+Goll_022,Goll_p019,effect,12.0,,12.0,participant,responder,True,True,1.2328501,2,True
+Goll_023,Goll_p020,effect,0.0,,0.0,participant,responder,True,True,1.6241201,2,True
+Goll_024,Goll_p020,effect,6.0,,6.0,participant,responder,True,True,0.34665042,1,True
+Goll_025,Goll_p020,effect,12.0,,12.0,participant,responder,True,True,1.8857113,2,True
+Goll_026,Goll_p021,effect,0.0,,0.0,participant,responder,True,True,0.68699443,1,True
+Goll_027,Goll_p021,effect,6.0,,6.0,participant,responder,True,True,1.3146446,2,True
+Goll_028,Goll_p021,effect,12.0,,12.0,participant,responder,True,True,0.82192636,2,True
+Goll_029,Goll_p022,effect,0.0,,0.0,participant,responder,True,True,-0.21772188,2,True
+Goll_030,Goll_p022,effect,6.0,,6.0,participant,responder,True,True,0.9732238,2,True
+Goll_031,Goll_p022,effect,12.0,,12.0,participant,responder,True,True,1.4131641,2,True
+Goll_032,Goll_p023,effect,0.0,,0.0,participant,responder,True,True,1.5635016,2,True
+Goll_033,Goll_p023,effect,6.0,,6.0,participant,responder,True,True,0.90770733,2,True
+Goll_034,Goll_p023,effect,12.0,,12.0,participant,responder,True,True,1.399787,2,True
+Goll_035,Goll_p024,effect,0.0,,0.0,participant,responder,True,True,1.2873331,2,True
+Goll_036,Goll_p024,effect,6.0,,6.0,participant,responder,True,True,1.4053577,2,True
+Goll_037,Goll_p024,effect,12.0,,12.0,participant,responder,True,True,1.2213887,2,True
+Goll_038,Goll_p025,effect,0.0,,0.0,participant,responder,True,True,1.3165283,2,True
+Goll_039,Goll_p025,effect,6.0,,6.0,participant,responder,True,True,1.0834298,2,True
+Goll_040,Goll_p025,effect,12.0,,12.0,participant,responder,True,True,1.8813547,2,True
+Goll_041,Goll_p026,effect,0.0,,0.0,participant,responder,True,True,0.90729475,2,True
+Goll_042,Goll_p026,effect,6.0,,6.0,participant,responder,True,True,1.2613008,2,True
+Goll_043,Goll_p026,effect,12.0,,12.0,participant,responder,True,True,1.5046772,2,True
+Goll_044,Goll_p027,effect,0.0,,0.0,participant,responder,True,True,-1.645307,1,True
+Goll_045,Goll_p027,effect,6.0,,6.0,participant,responder,True,True,0.8661716,2,True
+Goll_046,Goll_p027,effect,12.0,,12.0,participant,responder,True,True,-0.24161184,1,True
+Goll_047,Goll_p028,effect,0.0,,0.0,participant,responder,True,True,0.6976675,2,True
+Goll_048,Goll_p028,effect,6.0,,6.0,participant,responder,True,True,1.0942899,2,True
+Goll_049,Goll_p028,effect,12.0,,12.0,participant,responder,True,True,1.0133488,2,True
+Goll_050,Goll_p029,effect,0.0,,0.0,participant,responder,True,True,1.8788738,2,True
+Goll_051,Goll_p029,effect,6.0,,6.0,participant,responder,True,True,1.8050617,2,True
+Goll_052,Goll_p029,effect,12.0,,12.0,participant,responder,True,True,1.1922374,2,True
+Goll_053,Goll_p030,effect,0.0,,0.0,participant,responder,True,True,0.07704303,2,True
+Goll_054,Goll_p030,effect,6.0,,6.0,participant,responder,True,True,-0.55110013,2,True
+Goll_055,Goll_p030,effect,12.0,,12.0,participant,responder,True,True,1.1275368,2,True
+Goll_056,Goll_p031,effect,0.0,,0.0,participant,responder,True,True,2.3538918,2,True
+Goll_057,Goll_p031,effect,6.0,,6.0,participant,responder,True,True,1.1970632,2,True
+Goll_058,Goll_p031,effect,12.0,,12.0,participant,responder,True,True,2.0190022,2,True
+Goll_059,Goll_p032,no effect,0.0,,0.0,participant,non_responder,True,True,1.699301,2,False
+Goll_060,Goll_p032,no effect,6.0,,6.0,participant,non_responder,True,True,0.4871022,2,False
+Goll_061,Goll_p032,no effect,12.0,,12.0,participant,non_responder,True,True,2.92489,2,False
+Goll_062,Goll_p033,no effect,0.0,,0.0,participant,non_responder,True,True,0.22357674,1,False
+Goll_063,Goll_p033,no effect,6.0,,6.0,participant,non_responder,True,True,1.0979115,1,False
+Goll_064,Goll_p033,no effect,12.0,,12.0,participant,non_responder,True,True,0.6774192,2,False
+Goll_065,Goll_p034,no effect,0.0,,0.0,participant,non_responder,True,True,0.61480653,2,False
+Goll_066,Goll_p034,no effect,6.0,,6.0,participant,non_responder,True,True,2.8952656,2,False
+Goll_067,Goll_p034,no effect,12.0,,12.0,participant,non_responder,True,True,1.6227182,2,False
+Goll_068,Goll_p035,no effect,0.0,,0.0,participant,non_responder,True,True,0.97046053,2,False
+Goll_069,Goll_p035,no effect,6.0,,6.0,participant,non_responder,True,True,2.4517193,2,False
+Goll_070,Goll_p035,no effect,12.0,,12.0,participant,non_responder,True,True,0.7400503,2,False
+Goll_071,Goll_p036,no effect,0.0,,0.0,participant,non_responder,True,True,1.730266,2,False
+Goll_072,Goll_p036,no effect,6.0,,6.0,participant,non_responder,True,True,0.852689,2,False
+Goll_073,Goll_p036,no effect,12.0,,12.0,participant,non_responder,True,True,1.1856154,2,False
+Goll_074,Goll_p037,no effect,0.0,,0.0,participant,non_responder,True,True,0.8409525,2,False
+Goll_075,Goll_p037,no effect,6.0,,6.0,participant,non_responder,True,True,0.18360105,2,False
+Goll_076,Goll_p037,no effect,12.0,,12.0,participant,non_responder,True,True,0.4837864,2,False
+Goll_077,Goll_p038,no effect,0.0,,0.0,participant,non_responder,True,True,0.1758797,2,False
+Goll_078,Goll_p038,no effect,6.0,,6.0,participant,non_responder,True,True,1.651993,2,False
+Goll_079,Goll_p038,no effect,12.0,,12.0,participant,non_responder,True,True,1.4111325,2,False
+Goll_080,Goll_p039,no effect,0.0,,0.0,participant,non_responder,True,True,1.1743705,2,False
+Goll_081,Goll_p039,no effect,6.0,,6.0,participant,non_responder,True,True,1.2440678,2,False
+Goll_082,Goll_p039,no effect,12.0,,12.0,participant,non_responder,True,True,2.4530869,2,False

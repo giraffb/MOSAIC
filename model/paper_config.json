@@ -1,0 +1,16 @@
+{
+  "strategy": "joint",
+  "health_weight": 1.0,
+  "max_targets": null,
+  "max_increase_fold": 2.0,
+  "max_decrease_fold": 2.0,
+  "amplitude_penalty": 0.02,
+  "grid_steps": 4,
+  "refine_levels": 2,
+  "beam": 4,
+  "min_improvement": 0.0001,
+  "screen_draws": 32,
+  "selection_draws": 256,
+  "max_candidates": 50000,
+  "max_local_rounds": 50
+}
